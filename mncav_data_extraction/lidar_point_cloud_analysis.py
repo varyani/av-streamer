@@ -1,47 +1,87 @@
 import os
 import numpy as np
-import pcl
 import ros_numpy
 import rosbag
 import sensor_msgs
-
+import open3d as o3d
+import sys
 
 def convert_pc_msg_to_np(pc_msg):
     pc_msg.__class__ = sensor_msgs.msg._PointCloud2.PointCloud2
     offset_sorted = {f.offset: f for f in pc_msg.fields}
     pc_msg.fields = [f for (_, f) in sorted(offset_sorted.items())]
-
     pc_array = ros_numpy.point_cloud2.pointcloud2_to_array(pc_msg)
-    pc_xyz = pc_array[['x', 'y', 'z', 'intensity']]
-    # Flatten the array
-    pc_flattened = np.concatenate(pc_xyz)
-    # Reshape the flattened array
+    pc_flattened = np.concatenate(pc_array)
     pc_np = np.array(pc_flattened.tolist())
 
-    # pc_np = ros_numpy.point_cloud2.pointcloud2_to_xyz_array(pc_msg, remove_nans=True) # works only for xyz co-ordinates
-    #pc_pcl = pcl.PointCloud(np.array(pc_np, dtype=np.float32)) # works only for xyz co-ordinates
+    xyz = pc_np[:, 0:3]
+    intensity = [[i] for i in pc_np[:, 3]]
+    t = [[i] for i in pc_np[:, 4]]
+    reflectivity = [[i] for i in pc_np[:, 5]]
+    ring = [[i] for i in pc_np[:, 6]]
+    ambient = [[i] for i in pc_np[:, 7]]
+    range = [[i] for i in pc_np[:, 8]]
 
-    pc_pcl = pcl.PointCloud_PointXYZI(np.array(pc_np, dtype=np.float32))
-    return pc_np, pc_pcl  # point cloud in numpy and pcl format
+    pcd = o3d.t.geometry.PointCloud()
+    pcd.point["positions"] = o3d.core.Tensor(xyz)
+    pcd.point["intensity"] = o3d.core.Tensor(intensity)
+    pcd.point["t"] = o3d.core.Tensor(t)
+    pcd.point["reflectivity"] = o3d.core.Tensor(reflectivity)
+    pcd.point["ring"] = o3d.core.Tensor(ring)
+    pcd.point["ambient"] = o3d.core.Tensor(ambient)
+    pcd.point["range"] = o3d.core.Tensor(range)
+    return pc_np, pcd
+
+if len(sys.argv) != 2:
+    print("Usage: python your_script.py <ouster_name>")
+    sys.exit(1)
+
+ouster_name = sys.argv[1]
+
+if ouster_name in ["front_ouster", "left_side_ouster", "right_side_ouster"]:
+    ros_topic = f"/vehicle/lidar/{ouster_name}/points"
+else:
+    print("Invalid ouster name. Please provide one of: front_ouster, left_side_ouster, right_side_ouster.")
+    sys.exit(1)
 
 
-# specify the directory where to save the PCD files
-output_dir = '/media/nitin/External/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-30-35_1_front_ouster_pcd_raw'
+output_dir_raw = f'/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_{ouster_name}_pcd_raw'
+if not os.path.exists(output_dir_raw):
+    os.makedirs(output_dir_raw)
 
-# create the output directory if it does not exist
-if not os.path.exists(output_dir):
-    os.makedirs(output_dir)
+output_dir_voxel_half = f'/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_{ouster_name}_pcd_voxel_0.5'
+if not os.path.exists(output_dir_voxel_half):
+    os.makedirs(output_dir_voxel_half)
 
-# Use a ros subscriber to run it online
+output_dir_voxel_one_tenth = f'/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_{ouster_name}_pcd_voxel_0.1'
+if not os.path.exists(output_dir_voxel_one_tenth):
+    os.makedirs(output_dir_voxel_one_tenth)
 
-# To run it offline on a rosbag use:
 counter = 1
+
+
 for topic, msg, t in rosbag.Bag(
-        '/media/jason/Data/MNCav-Drive-Data-Partial/Day4-Partial/WinonaToMinneapolis/drive_mn_2022-08-18-12-30-35_1.bag').read_messages():
-    if topic == "/vehicle/lidar/front_ouster/points":
-        print("saving point cloud file ", counter)
-        pc_np, pc_pcl = convert_pc_msg_to_np(msg)
+    '/media/nitin/nitin/rosbag/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0.bag').read_messages():
+    if topic == ros_topic:
+        pc_np, pcd = convert_pc_msg_to_np(msg)
+
+        print("saving raw point cloud file ", counter)
         filename = 'point_cloud_{:02d}.pcd'.format(counter)
-        filepath = os.path.join(output_dir, filename)
-        pcl.save(pc_pcl, filepath)  # save the point cloud to a PCD file
+        filepath = os.path.join(output_dir_raw, filename)
+        o3d.t.io.write_point_cloud(filepath, pcd, write_ascii=True)
+
+        downsampled_pcd = pcd.voxel_down_sample(voxel_size=0.5)
+        print("saving downsampled voxel point cloud file (0.5 voxel size) ", counter)
+        filename = 'point_cloud_downsampled_half_{:02d}.pcd'.format(counter)
+        filepath = os.path.join(output_dir_voxel_half, filename)
+        o3d.t.io.write_point_cloud(filepath, downsampled_pcd, write_ascii=True)
+        print("compression ratio", downsampled_pcd.point["positions"].shape[0] / pcd.point["positions"].shape[0])
+
+        downsampled_pcd_2 = pcd.voxel_down_sample(voxel_size=0.1)
+        print("saving downsampled voxel point cloud file (0.1 voxel size) ", counter)
+        filename = 'point_cloud_downsampled_one_tenth_{:02d}.pcd'.format(counter)
+        filepath = os.path.join(output_dir_voxel_one_tenth, filename)
+        o3d.t.io.write_point_cloud(filepath, downsampled_pcd_2, write_ascii=True)
+        print("compression ratio", downsampled_pcd_2.point["positions"].shape[0] / pcd.point["positions"].shape[0])
+
         counter += 1

@@ -32,7 +32,7 @@ def camera_info_callback(msg):
 def main():
     if len(sys.argv) != 5:
         print("Usage: python3 script_name.py <folder_name> <bag> <sensor> <frame_rate>")
-        print("Example: python3 video_analysis.py /media/nitin/External/Day4/WinonaToMinneapolis drive_mn_2022-08-18-12-25-35_0 cam_f 30")
+        print("Example: python3 video_analysis.py /media/nitin/nitin/extracted/Day4/WinonaToMinneapolis drive_mn_2022-08-18-12-25-35_0 cam_f 30")
         return
 
     folder_name, bag, sensor, frame_rate = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
