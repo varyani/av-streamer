@@ -57,11 +57,12 @@ while True:
     cap.release()
     cv2.destroyAllWindows()
 
-    with open('../results/receiver_stats.csv', 'w', newline='') as csvfile:
+    with open('../results/video_receiver_stats.csv', 'w', newline='') as csvfile:
         csvwriter = csv.writer(csvfile)
-        csvwriter.writerow(['Frame Number', 'Frame Available Time', 'Actual Playback Time', 'Ideal Playback Time'])
+        csvwriter.writerow(['Frame Number', 'Frame Available Time', 'Ideal Playback Time', 'Actual Playback Time'])
         for i in range(len(frame_numbers)):
-            csvwriter.writerow([frame_numbers[i], frame_available_times[i], actual_playback_times[i], ideal_playback_times[i]])
+            csvwriter.writerow(
+                [frame_numbers[i], frame_available_times[i], ideal_playback_times[i], actual_playback_times[i]])
 
     print("Frame available times saved to receiver_stats.csv")
     break
