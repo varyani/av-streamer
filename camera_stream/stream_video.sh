@@ -41,7 +41,7 @@ echo "FFmpeg Command: ffmpeg -re -i \"$input_file\" -c copy -rtsp_transport \"$3
 
 start_time=$(date +"%Y-%m-%d %H:%M:%S")
 echo "Start Time: $start_time" >> "$log_file"
-#ffmpeg -re -i "$input_file" -c copy -rtsp_transport "$3" -f rtsp "$output_url"
+ffmpeg -re -i "$input_file" -c copy -rtsp_transport "$3" -f rtsp "$output_url"
 
 end_time=$(date +"%Y-%m-%d %H:%M:%S")
 echo "End Time: $end_time" >> "$log_file"
