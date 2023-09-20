@@ -4,14 +4,15 @@ import datetime
 import csv
 
 rtsp_url = "rtsp://15.181.49.210:8554/mystream?tcp"
-fps = 30  # Frames per second
+fps = 30
+csv_counter = 1
 
 while True:
     cap = cv2.VideoCapture(rtsp_url)
 
     if not cap.isOpened():
         print("Error: Could not open RTSP stream. Retrying...")
-        time.sleep(0.01)
+        time.sleep(5)
         continue
 
     frame_available_times = []
@@ -57,12 +58,14 @@ while True:
     cap.release()
     cv2.destroyAllWindows()
 
-    with open('../results/video_receiver_stats.csv', 'w', newline='') as csvfile:
+    csv_filename = f'../results/video_receiver_stats_{csv_counter:02d}.csv'
+    with open(csv_filename, 'w', newline='') as csvfile:
         csvwriter = csv.writer(csvfile)
         csvwriter.writerow(['Frame Number', 'Frame Available Time', 'Ideal Playback Time', 'Actual Playback Time'])
         for i in range(len(frame_numbers)):
             csvwriter.writerow(
                 [frame_numbers[i], frame_available_times[i], ideal_playback_times[i], actual_playback_times[i]])
 
-    print("Frame available times saved to receiver_stats.csv")
-    break
+    print(f"Frame available times saved to {csv_filename}")
+
+    csv_counter += 1
