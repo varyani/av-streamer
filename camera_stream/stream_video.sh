@@ -9,7 +9,7 @@ if [[ $# -ne 3 ]]; then
 fi
 
 directory_name="$1"
-input_dir="/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/$directory_name"
+input_dir="/media/nitin/nitin/extracted/$directory_name"
 output_url="rtsp://15.181.49.210:8554/mystream"
 
 case $2 in
