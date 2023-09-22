@@ -13,10 +13,10 @@ commands=(
     "python3 point_cloud_http_client.py ${folder_name}/${bag_name}_front_ouster_pcd_raw"
     "python3 point_cloud_http_client.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.1"
     "python3 point_cloud_http_client.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.5"
-    "python3 point_cloud_merged_http_client.py ${folder_name}/${bag_name}_front_ouster_pcd_raw ${folder_name}/${bag_name}_left_side_ouster_pcd_raw ${folder_name}/${bag_name}_right_side_ouster_pcd_raw"
-    "python3 point_cloud_merged_http_client.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.1 ${folder_name}/${bag_name}_left_side_ouster_pcd_voxel_0.1 ${folder_name}/${bag_name}_right_side_ouster_pcd_voxel_0.1"
-    "python3 point_cloud_merged_http_client.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.5 ${folder_name}/${bag_name}_left_side_ouster_pcd_voxel_0.5 ${folder_name}/${bag_name}_right_side_ouster_pcd_voxel_0.5"
-)
+    "python3 point_cloud_http_client.py ${folder_name}/${bag_name}_merged_pcd_raw"
+    "python3 point_cloud_http_client.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.1"
+    "python3 point_cloud_http_client.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.5"
+   )
 
 
 if [[ "$1" =~ ^[1-9]|10|11|12$ ]]; then
