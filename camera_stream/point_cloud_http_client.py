@@ -5,11 +5,12 @@ import requests
 import concurrent.futures
 
 
-def send_file(file_path, server_url):
+def send_file_content(file_path, server_url, counter):
     if os.path.exists(file_path):
         with open(file_path, 'rb') as file:
-            files = {'file': (os.path.basename(file_path), file)}
-            response = requests.post(server_url, files=files)
+            file_content = file.read()
+            payload = {'counter': counter, 'content': file_content.decode()}  # Convert bytes to str
+            response = requests.post(server_url, json=payload)
             print(response.text)
 
 
@@ -29,8 +30,8 @@ while True:
     print(start_time)
     file_path = f"{input_dir}/point_cloud_{counter:02d}.pcd"
     with concurrent.futures.ThreadPoolExecutor() as executor:
-        future = executor.submit(send_file, file_path, server_url)
+        future = executor.submit(send_file_content, file_path, server_url, counter)
         # Start sending the next file immediately after submitting the current file
         counter += 1
     end_time = time.time()
-    time.sleep(max(0.0, 0.1-(end_time-start_time)))     # Wait for 0.1 seconds before sending the next file (10 scans per second)
+    time.sleep(max(0.0, 0.1 - (end_time - start_time)))  # Wait for 0.1 seconds before sending the next file (10 scans per second)
