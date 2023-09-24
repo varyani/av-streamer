@@ -3,7 +3,7 @@ import time
 import datetime
 import csv
 
-rtsp_url = "rtsp://15.181.49.210:8554/mystream?tcp"
+rtsp_url = "rtsp://15.181.49.40:8554/mystream?tcp"
 fps = 30
 csv_counter = 1
 
@@ -12,7 +12,7 @@ while True:
 
     if not cap.isOpened():
         print("Error: Could not open RTSP stream. Retrying...")
-        time.sleep(5)
+        time.sleep(0.1)
         continue
 
     frame_available_times = []

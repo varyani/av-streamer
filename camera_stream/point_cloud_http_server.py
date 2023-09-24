@@ -21,7 +21,7 @@ def upload_file():
     global previous_filename
     file = request.files['file']
     if file:
-        if file.filename == "point_cloud_01.pcd" and previous_filename != "point_cloud_01.pcd":
+        if file.filename == "point_cloud_01.pcd":
             generate_csv_filename()
             with open(csv_filename, mode='w', newline='') as csv_file:
                 writer = csv.writer(csv_file)
