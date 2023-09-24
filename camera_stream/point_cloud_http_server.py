@@ -8,7 +8,6 @@ app = Flask(__name__)
 # Initialize a counter for the CSV filename
 csv_counter = 1
 csv_filename = None
-previous_filename = None
 
 def generate_csv_filename():
     global csv_counter
@@ -18,15 +17,17 @@ def generate_csv_filename():
 
 @app.route('/upload', methods=['POST'])
 def upload_file():
-    global previous_filename
-    file = request.files['file']
-    if file:
-        if file.filename == "point_cloud_01.pcd":
+    data = request.get_json()
+    if data and 'content' in data:
+        content = data['content']
+        counter = data['counter']
+        if counter == 1:
             generate_csv_filename()
+
             with open(csv_filename, mode='w', newline='') as csv_file:
                 writer = csv.writer(csv_file)
                 writer.writerow(
-                    ["File Name", "Point Cloud Available Time", "Ideal Display Time", "Actual Display Time"])
+                ["File Number", "Point Cloud Available Time", "Ideal Display Time", "Actual Display Time"])
 
         current_time = time.time()
         pc_avail_time = current_time
@@ -35,13 +36,12 @@ def upload_file():
 
         with open(csv_filename, mode='a', newline='') as csv_file:
             writer = csv.writer(csv_file)
-            writer.writerow([file.filename, pc_avail_time, ideal_display_time, actual_display_time])
+            writer.writerow([counter, pc_avail_time, ideal_display_time, actual_display_time])
 
-        print(f"File {file.filename} received")
-        previous_filename =file.filename
-        return f"File {file.filename} uploaded"
 
-    return 'No file received.'
+        return f"File {counter} content uploaded"
+
+    return 'No file content received.'
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=8080)
