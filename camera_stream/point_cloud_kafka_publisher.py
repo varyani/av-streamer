@@ -1,7 +1,6 @@
 import sys
 import time
 import os
-import threading
 import json
 from confluent_kafka import Producer
 
@@ -26,14 +25,6 @@ def produce_files(directory_name, topic_name):
 
     file_counter = 1
 
-    def flush_periodically():
-        while True:
-            producer.flush()  # flush asynchronously from the local queue
-
-    flush_thread = threading.Thread(target=flush_periodically)
-    flush_thread.daemon = True
-    flush_thread.start()
-
     while True:
         start_time = time.time()
         print(start_time)
@@ -48,6 +39,7 @@ def produce_files(directory_name, topic_name):
                 }
                 producer.produce(topic=topic_name, value=json.dumps(message_value),
                                  callback=delivery_report)
+                producer.flush()
             file_counter += 1
         else:
             break
