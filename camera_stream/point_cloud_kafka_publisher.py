@@ -17,6 +17,7 @@ def produce_files(directory_name, topic_name):
     producer_config = {
         'bootstrap.servers': '15.181.49.118:9092',
         'message.max.bytes': 6291456,  # 6 MB
+        'acks': '0',
     }
 
     producer = Producer(producer_config)
