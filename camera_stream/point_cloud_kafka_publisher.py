@@ -2,7 +2,7 @@ import sys
 import time
 import os
 import threading
-import json  # Added JSON module
+import json
 from confluent_kafka import Producer
 
 
@@ -41,12 +41,10 @@ def produce_files(directory_name, topic_name):
         if os.path.exists(file_path):
             with open(file_path, 'rb') as file:
                 file_content = file.read()
-                # Create a dictionary to include both file content and file name
                 message_value = {
                     'file_name': file_name,
                     'file_content': file_content.decode('utf-8')  # Convert bytes to string
                 }
-                # Serialize the dictionary to JSON and send it as the message value
                 producer.produce(topic=topic_name, value=json.dumps(message_value),
                                  callback=delivery_report)
             file_counter += 1
