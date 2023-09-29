@@ -10,7 +10,7 @@ fi
 
 directory_name="$1"
 input_dir="/media/nitin/nitin/extracted/$directory_name"
-output_url="rtsp://15.181.49.40:8554/mystream"
+output_url="rtsp://15.181.49.118:8554/mystream"
 
 case $2 in
   h264)
