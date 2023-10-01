@@ -1,10 +1,4 @@
 --------------------------------------------------------
-2023-09-29 23:12:09 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
---------------------------------------------------------
-2023-09-29 23:14:20 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
---------------------------------------------------------
-2023-09-29 23:42:02 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
---------------------------------------------------------
 2023-09-29 23:45:18 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
 2023-09-29 23:56:52 - Completed command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
 --------------------------------------------------------
