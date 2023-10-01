@@ -3,7 +3,6 @@ import json
 import time
 import csv
 
-# Initialize a counter for the CSV filename
 csv_counter = 1
 csv_filename = None
 
@@ -41,13 +40,10 @@ def consume_files(topic_name):
                 break
 
         try:
-            # Parse the JSON message value
             message_value = json.loads(msg.value())
-            # Extract the file name
             file_name = message_value.get('file_name', 'Unknown')
             current_time = time.time()
 
-            # Check if the file name is "point_cloud_01.pcd"
             if file_name == "point_cloud_01.pcd":
                 first_pcd_available_time = current_time
                 pcd_available_time = current_time
