@@ -16,14 +16,13 @@ commands=(
     "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_merged_pcd_raw"
     "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.1"
     "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.5"
-   )
-
+)
 
 if [[ "$1" =~ ^[1-9]|10|11|12$ ]]; then
     echo "--------------------------------------------------------" >> ../results_client/timestamps.txt
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Started command: ${commands[$1-1]}"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Started command: ${commands[$1-1]}" >> ../results_client/timestamps.txt
-    ${commands[$1-1]} >> ../results_client/command_$1.txt 2>&1
+    ${commands[$1-1]} 2>&1 | tee ../results_client/command_$1.txt
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Completed command: ${commands[$1-1]}"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Completed command: ${commands[$1-1]}" >> ../results_client/timestamps.txt
     echo "--------------------------------------------------------" >> ../results_client/timestamps.txt
