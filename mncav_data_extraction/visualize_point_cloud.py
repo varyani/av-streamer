@@ -1,6 +1,6 @@
 import open3d as o3d
 
-pcd = o3d.io.read_point_cloud('1.pcd')
+pcd = o3d.io.read_point_cloud('point_cloud_01.pcd')
 downsampled_pcd = o3d.io.read_point_cloud('downsampled.pcd')
 
 
