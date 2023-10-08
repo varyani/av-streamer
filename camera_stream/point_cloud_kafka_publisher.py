@@ -17,7 +17,7 @@ def produce_files(directory_name, topic_name):
         'bootstrap.servers': '15.181.49.118:9092',
         'message.max.bytes': 6291456,  # 6 MB
         'acks': '0',
-        'queue.buffering.max.kbytes': 2000000,
+        # 'queue.buffering.max.kbytes': 50000,
     }
 
     producer = Producer(producer_config)
@@ -40,7 +40,7 @@ def produce_files(directory_name, topic_name):
                 }
                 producer.produce(topic=topic_name, value=json.dumps(message_value),
                                  callback=delivery_report)
-                #producer.flush()
+                producer.flush()
             file_counter += 1
         else:
             break
