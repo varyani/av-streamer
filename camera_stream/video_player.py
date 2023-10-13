@@ -3,7 +3,7 @@ import time
 import datetime
 import csv
 
-rtsp_url = "rtsp://15.181.49.40:8554/mystream?tcp"
+rtsp_url = "rtsp://15.181.49.118:8554/mystream?tcp"
 fps = 30
 csv_counter = 1
 
