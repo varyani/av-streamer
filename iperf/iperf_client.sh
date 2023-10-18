@@ -1,11 +1,12 @@
 #!/bin/bash
 
-SERVER_HOST="15.181.49.118"
-SERVER_PORT=5201 
+if [ $# -ne 1 ]; then
+  echo "Usage: $0 <test_number>"
+  exit 1
+fi
 
-TEST_DURATION=300  # seconds
-OUTPUT_FILE="iperf_results.txt"
+test_number="$1"
 
-iperf3 -c "$SERVER_HOST" -p $SERVER_PORT -t $TEST_DURATION -f M -o "$OUTPUT_FILE" -b 500M
+output_file="iperf_results_$(printf "%02d" "$test_number").txt"
 
-cat "$OUTPUT_FILE"
+iperf3 -c 15.181.49.118 -b 500M -t 300 -i 1 | tee "$output_file"
