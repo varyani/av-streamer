@@ -4,7 +4,7 @@ from datetime import datetime
 import sys
 
 if len(sys.argv) != 2:
-    print("Usage: python script.py <csv_file_name>")
+    print("Usage: python3 script.py <csv_file_name>")
     sys.exit(1)
 
 csv_file_name = sys.argv[1]

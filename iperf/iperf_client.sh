@@ -1,0 +1,11 @@
+#!/bin/bash
+
+SERVER_HOST="15.181.49.118"
+SERVER_PORT=5201 
+
+TEST_DURATION=300  # seconds
+OUTPUT_FILE="iperf_results.txt"
+
+iperf3 -c "$SERVER_HOST" -p $SERVER_PORT -t $TEST_DURATION -f M -o "$OUTPUT_FILE" -b 500M
+
+cat "$OUTPUT_FILE"
