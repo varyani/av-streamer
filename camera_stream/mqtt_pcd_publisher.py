@@ -61,3 +61,4 @@ while True:
 
 # Disconnect from the MQTT broker (this code will not be reached in this infinite loop)
 # client.disconnect()
+time.sleep(2000)
