@@ -60,4 +60,4 @@ while True:
     time.sleep(max(0.0, 0.1 - (end_time - start_time)))
 
 # Disconnect from the MQTT broker (this code will not be reached in this infinite loop)
-client.disconnect()
+# client.disconnect()
