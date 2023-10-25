@@ -29,8 +29,9 @@ def send_file(file_path):
         # Serialize the dictionary to JSON and publish it as the message payload
         payload = json.dumps(data)
 
-        client.publish(MQTT_TOPIC, payload=payload, qos=2, retain=False)
-        client.loop(2,10)
+        client.publish(MQTT_TOPIC, payload=payload, qos=0, retain=False)
+
+
 
 # Parse command-line arguments
 parser = argparse.ArgumentParser()
@@ -40,7 +41,7 @@ args = parser.parse_args()
 # Directory containing files to send
 directory_name = args.directory_name
 FILES_FOLDER = f"/media/nitin/nitin/extracted/{directory_name}"
-
+client.loop_start()
 # Main loop for sending files
 while True:
     file_name = f"point_cloud_{file_counter:02d}.pcd"
@@ -61,4 +62,3 @@ while True:
     time.sleep(max(0.0, 0.1 - (end_time - start_time)))
 
 # Disconnect from the MQTT broker (this code will not be reached in this infinite loop)
-client.disconnect()
