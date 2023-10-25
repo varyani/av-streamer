@@ -68,9 +68,9 @@ for topic, msg, t in rosbag.Bag(
         pc_np, pcd = convert_pc_msg_to_np(msg)
 
         print("saving raw point cloud file ", counter)
-        filename = 'point_cloud_{:02d}.pcd'.format(counter)
-        filepath = os.path.join(output_dir_raw, filename)
-        o3d.t.io.write_point_cloud(filepath, pcd, write_ascii=True)
+        # filename = 'point_cloud_{:02d}.pcd'.format(counter)
+        # filepath = os.path.join(output_dir_raw, filename)
+        # o3d.t.io.write_point_cloud(filepath, pcd, write_ascii=True)
 
         filename = 'point_cloud_{:02d}.ply'.format(counter)
         filepath = os.path.join(output_dir_raw, filename)
@@ -78,10 +78,10 @@ for topic, msg, t in rosbag.Bag(
 
         downsampled_pcd = pcd.voxel_down_sample(voxel_size=0.5)
         print("saving downsampled voxel point cloud file (0.5 voxel size) ", counter)
-        filename = 'point_cloud_downsampled_half_{:02d}.pcd'.format(counter)
-        filepath = os.path.join(output_dir_voxel_half, filename)
-        o3d.t.io.write_point_cloud(filepath, downsampled_pcd, write_ascii=True)
-        print("compression ratio", downsampled_pcd.point["positions"].shape[0] / pcd.point["positions"].shape[0])
+        # filename = 'point_cloud_downsampled_half_{:02d}.pcd'.format(counter)
+        # filepath = os.path.join(output_dir_voxel_half, filename)
+        # o3d.t.io.write_point_cloud(filepath, downsampled_pcd, write_ascii=True)
+        # print("compression ratio", downsampled_pcd.point["positions"].shape[0] / pcd.point["positions"].shape[0])
 
         filename = 'point_cloud_downsampled_half_{:02d}.ply'.format(counter)
         filepath = os.path.join(output_dir_voxel_half, filename)
@@ -89,10 +89,10 @@ for topic, msg, t in rosbag.Bag(
 
         downsampled_pcd_2 = pcd.voxel_down_sample(voxel_size=0.1)
         print("saving downsampled voxel point cloud file (0.1 voxel size) ", counter)
-        filename = 'point_cloud_downsampled_one_tenth_{:02d}.pcd'.format(counter)
-        filepath = os.path.join(output_dir_voxel_one_tenth, filename)
-        o3d.t.io.write_point_cloud(filepath, downsampled_pcd_2, write_ascii=True)
-        print("compression ratio", downsampled_pcd_2.point["positions"].shape[0] / pcd.point["positions"].shape[0])
+        # filename = 'point_cloud_downsampled_one_tenth_{:02d}.pcd'.format(counter)
+        # filepath = os.path.join(output_dir_voxel_one_tenth, filename)
+        # o3d.t.io.write_point_cloud(filepath, downsampled_pcd_2, write_ascii=True)
+        # print("compression ratio", downsampled_pcd_2.point["positions"].shape[0] / pcd.point["positions"].shape[0])
 
         filename = 'point_cloud_downsampled_one_tenth_{:02d}.ply'.format(counter)
         filepath = os.path.join(output_dir_voxel_one_tenth, filename)

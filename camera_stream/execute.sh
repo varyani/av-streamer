@@ -10,12 +10,12 @@ commands=(
     "./stream_video.sh ${folder_name}/${bag_name}_merged_videos_fl_f_fr h264 tcp"
     "./stream_video.sh ${folder_name}/${bag_name}_merged_videos_fl_f_fr h265 tcp"
     "./stream_video.sh ${folder_name}/${bag_name}_merged_videos_fl_f_fr mjpeg tcp"
-    "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_front_ouster_pcd_raw"
-    "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.1"
-    "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.5"
-    "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_merged_pcd_raw"
-    "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.1"
-    "python3 point_cloud_kafka_publisher.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.5"
+    "python3 mqtt_pcd_publisher.py ${folder_name}/${bag_name}_front_ouster_pcd_raw"
+    "python3 mqtt_pcd_publisher.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.1"
+    "python3 mqtt_pcd_publisher.py ${folder_name}/${bag_name}_front_ouster_pcd_voxel_0.5"
+    "python3 mqtt_pcd_publisher.py ${folder_name}/${bag_name}_merged_pcd_raw"
+    "python3 mqtt_pcd_publisher.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.1"
+    "python3 mqtt_pcd_publisher.py ${folder_name}/${bag_name}_merged_pcd_voxel_0.5"
 )
 
 if [[ "$1" =~ ^[1-9]|10|11|12$ ]]; then
