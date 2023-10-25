@@ -11,7 +11,6 @@ MQTT_TOPIC = "file_transfer"
 counter = 1
 # Directory to save received files
 RECEIVED_FILES_FOLDER = "/home/ubuntu/Projects/av-streamer/data"
-csv_counter = 1
 csv_filename = None
 first_pcd_available_time = 0
 
@@ -19,11 +18,16 @@ first_pcd_available_time = 0
 if not os.path.exists(RECEIVED_FILES_FOLDER):
     os.makedirs(RECEIVED_FILES_FOLDER)
 
+
 def generate_csv_filename():
-    global csv_counter
     global csv_filename
+    csv_counter=1
     csv_filename = f'../results/point_cloud_receiver_stats_{csv_counter}.csv'
-    csv_counter += 1
+    # Check if the file exists
+    while os.path.isfile(csv_filename):
+        csv_counter += 1  # Increment the counter if the file exists
+        csv_filename = f'../results/point_cloud_receiver_stats_{csv_counter}.csv'
+
 
 # Callback function to handle received MQTT messages
 def on_message(client, userdata, message):

@@ -9,7 +9,6 @@ MQTT_BROKER_HOST = "15.181.49.118"  # Replace with your MQTT broker's IP address
 MQTT_BROKER_PORT = 1883
 MQTT_TOPIC = "file_transfer"
 
-
 # Connect to the MQTT broker
 client = mqtt.Client()
 client.connect(MQTT_BROKER_HOST, MQTT_BROKER_PORT)
@@ -47,14 +46,15 @@ while True:
     file_path = os.path.join(FILES_FOLDER, file_name)
 
     if not os.path.exists(file_path):
-        # Check if the file doesn't exist; you can add appropriate error handling here
+        # Check if the file doesn't exist
         print(f"File not found: {file_path}")
+        break  # Terminate the loop if the file doesn't exist
     else:
-        start_time=time.time()
+        start_time = time.time()
         send_file(file_path)
-        end_time=time.time()
+        end_time = time.time()
         print(f"File sent: {file_name}")
-        print(f"time taken: {end_time-start_time}")
+        print(f"time taken: {end_time - start_time}")
         file_counter += 1
 
     time.sleep(max(0.0, 0.1 - (end_time - start_time)))
