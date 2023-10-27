@@ -10,8 +10,7 @@ MQTT_BROKER_PORT = 1883
 MQTT_TOPIC = "file_transfer"
 
 # Connect to the MQTT broker with a persistent session
-client_id = "teleop-av-5g"  # Replace with your unique client ID
-client = mqtt.Client(client_id=client_id, clean_session=False)
+client = mqtt.Client()
 client.connect(MQTT_BROKER_HOST, MQTT_BROKER_PORT)
 
 
@@ -32,7 +31,7 @@ def send_file(file_path):
         payload = json.dumps(data)
 
         # Publish with QoS 2 to ensure each message is received exactly once
-        client.publish(MQTT_TOPIC, payload=payload, qos=2, retain=True)
+        client.publish(MQTT_TOPIC, payload=payload, qos=2, retain=False)
 
 
 # Parse command-line arguments
@@ -43,7 +42,7 @@ args = parser.parse_args()
 # Directory containing files to send
 directory_name = args.directory_name
 FILES_FOLDER = f"/media/nitin/nitin/extracted/{directory_name}"
-client.loop_start()
+
 # Main loop for sending files
 while True:
     file_name = f"point_cloud_{file_counter:02d}.pcd"
@@ -63,5 +62,5 @@ while True:
 
     time.sleep(max(0.0, 0.1 - (end_time - start_time)))
 
-client.loop_stop()  # Stop network loop before disconnecting
+
 client.disconnect()  # Disconnect from the broker after all messages have been delivered
