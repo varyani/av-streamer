@@ -1,45 +1,41 @@
-import sys
-import time
-import os
 import socket
-import concurrent.futures
+import os
+import time
 
-def send_file_content(server_ip, server_port, directory_name):
-    input_dir = f"/media/nitin/nitin/extracted/{directory_name}"  # Change the path as needed
+# Client settings
+server_host = '15.181.49.118'
+server_port = 12352
+buffer_size = 1024
 
-    file_counter = 1
-    files_to_send = []
+# Client files directory
+directory_name = "Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw"
 
-    while True:
-        file_name = f"point_cloud_{file_counter:02d}.pcd"
-        file_path = os.path.join(input_dir, file_name)
-        if os.path.exists(file_path):
-            files_to_send.append(file_path)
-            file_counter += 1
-        else:
-            break
+# Connect to the server
+client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+client_socket.connect((server_host, server_port))
 
-    with concurrent.futures.ThreadPoolExecutor() as executor:
-        for file_path in files_to_send:
-            executor.submit(send_file, server_ip, server_port, file_path)
-            time.sleep(0.1)  # Add a 0.1-second delay before starting the next thread
+file_counter = 1
+file_path = f"/media/nitin/nitin/extracted/{directory_name}/point_cloud_{file_counter:02d}.pcd"
 
-def send_file(server_ip, server_port, file_path):
+# Send files to the server
+while os.path.exists(file_path):
+    start_time = time.time()  # Record the start time
+    print(f"File transmit time: {start_time}")
     with open(file_path, 'rb') as file:
-        file_content = file.read()
-        client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-        client_socket.connect((server_ip, server_port))
-        client_socket.sendall(file_content)
-        client_socket.close()
-        print("File sent:", file_path)
+        data = file.read(buffer_size)
+        while data:
+            client_socket.send(data)
+            data = file.read(buffer_size)
 
-if __name__ == '__main__':
-    if len(sys.argv) != 4:
-        print("Usage: python script.py server_ip server_port directory_name")
-        sys.exit(1)
 
-    server_ip = sys.argv[1]  # First command line argument: server IP address
-    server_port = int(sys.argv[2])  # Second command line argument: server port
-    directory_name = sys.argv[3]  # Third command line argument: directory name
+    end_time = time.time()  # Record the end time
+    time_diff=(end_time-start_time)
+    time.sleep(max(0.0,0.1-time_diff)) # Introduce a 0.1 ms delay here
+    print(f"File sent {file_counter}")
 
-    send_file_content(server_ip, server_port, directory_name)
+
+    file_counter += 1
+    file_path = f"/media/nitin/nitin/extracted/{directory_name}/point_cloud_{file_counter:02d}.pcd"
+
+# Close the client socket
+client_socket.close()
