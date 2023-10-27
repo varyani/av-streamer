@@ -9,9 +9,11 @@ MQTT_BROKER_HOST = "15.181.49.118"  # Replace with your MQTT broker's IP address
 MQTT_BROKER_PORT = 1883
 MQTT_TOPIC = "file_transfer"
 
-# Connect to the MQTT broker
-client = mqtt.Client()
+# Connect to the MQTT broker with a persistent session
+client_id = "teleop-av-5g"  # Replace with your unique client ID
+client = mqtt.Client(client_id=client_id, clean_session=False)
 client.connect(MQTT_BROKER_HOST, MQTT_BROKER_PORT)
+
 
 # Initialize file_counter
 file_counter = 1
@@ -29,8 +31,8 @@ def send_file(file_path):
         # Serialize the dictionary to JSON and publish it as the message payload
         payload = json.dumps(data)
 
-        client.publish(MQTT_TOPIC, payload=payload, qos=0, retain=False)
-
+        # Publish with QoS 2 to ensure each message is received exactly once
+        client.publish(MQTT_TOPIC, payload=payload, qos=2, retain=True)
 
 
 # Parse command-line arguments
@@ -61,4 +63,5 @@ while True:
 
     time.sleep(max(0.0, 0.1 - (end_time - start_time)))
 
-# Disconnect from the MQTT broker (this code will not be reached in this infinite loop)
+client.loop_stop()  # Stop network loop before disconnecting
+client.disconnect()  # Disconnect from the broker after all messages have been delivered
