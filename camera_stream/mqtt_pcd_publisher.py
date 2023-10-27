@@ -42,7 +42,7 @@ args = parser.parse_args()
 # Directory containing files to send
 directory_name = args.directory_name
 FILES_FOLDER = f"/media/nitin/nitin/extracted/{directory_name}"
-
+client.loop_start()
 # Main loop for sending files
 while True:
     file_name = f"point_cloud_{file_counter:02d}.pcd"
@@ -62,5 +62,5 @@ while True:
 
     time.sleep(max(0.0, 0.1 - (end_time - start_time)))
 
-
+client.loop_stop()  # Stop network loop before disconnecting
 client.disconnect()  # Disconnect from the broker after all messages have been delivered
