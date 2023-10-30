@@ -36,6 +36,7 @@ try:
         print(f"Accepted connection from {client_address}")
 
         counter = 1
+        csv_data = []
         while True:
             data = client_socket.recv(buffer_size)
             if not data:
