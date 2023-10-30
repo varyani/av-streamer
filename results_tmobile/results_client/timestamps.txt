@@ -1,0 +1,217 @@
+--------------------------------------------------------
+2023-10-19 20:40:56 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-19 20:40:56
+End Time: 2023-10-19 20:41:09
+--------------------------------------
+2023-10-19 20:41:09 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-19 20:41:25 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-19 20:41:25 - Completed command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-19 20:46:03 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-19 23:04:49 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
+--------------------------------------------------------
+2023-10-19 23:19:16 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-19 23:19:16
+End Time: 2023-10-19 23:24:20
+--------------------------------------
+2023-10-19 23:24:20 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-19 23:24:49 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h265 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h265 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h265.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-19 23:24:49
+End Time: 2023-10-19 23:29:52
+--------------------------------------
+2023-10-19 23:29:52 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h265 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-19 23:31:00 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr mjpeg tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr mjpeg tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr/output_mjpeg.avi" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-19 23:31:00
+End Time: 2023-10-19 23:47:06
+--------------------------------------
+2023-10-19 23:47:06 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr mjpeg tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-19 23:47:42 - Started command: python3 point_cloud_kafka_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.1
+--------------------------------------------------------
+2023-10-25 19:21:00 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-25 19:21:00
+End Time: 2023-10-25 19:21:08
+--------------------------------------
+2023-10-25 19:21:08 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 19:21:25 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-25 19:21:25
+End Time: 2023-10-25 19:21:43
+--------------------------------------
+2023-10-25 19:21:43 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 19:21:58 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-25 19:21:58 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 19:24:21 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:26:28 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:27:40 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:30:24 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:36:11 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:37:34 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:38:20 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:40:29 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:44:35 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:44:53 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:47:31 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:53:55 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 19:54:13 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-25 19:59:16 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 20:21:42 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 20:29:42 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 20:38:44 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-25 20:43:49 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 20:48:34 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 21:12:31 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 21:18:17 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-25 21:24:40 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 21:40:33 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-25 21:41:12 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
+--------------------------------------------------------
+2023-10-25 21:43:12 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.1
+--------------------------------------------------------
+2023-10-25 21:59:52 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.1
+2023-10-25 22:04:51 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.1
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 22:11:16 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
+2023-10-25 22:16:16 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 22:17:14 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.1
+2023-10-25 22:22:13 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.1
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 22:22:59 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.5
+2023-10-25 22:27:58 - Completed command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.5
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 22:28:27 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-25 22:28:27
+End Time: 2023-10-25 22:29:40
+--------------------------------------
+2023-10-25 22:29:40 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-25 22:31:06 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-25 22:31:06
+End Time: 2023-10-25 22:36:10
+--------------------------------------
+2023-10-25 22:36:10 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-27 16:56:00 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 16:56:56 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 16:58:41 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 17:05:39 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 17:34:03 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 17:35:16 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 17:38:28 - Started command: python3 mqtt_pcd_publisher.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 22:15:07 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-27 22:17:41 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-27 22:25:14 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 22:26:07 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-27 22:53:30 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-27 22:53:30
+End Time: 2023-10-27 22:53:46
+--------------------------------------
+2023-10-27 22:53:46 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-27 22:53:52 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-29 19:17:06 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-29 19:17:06 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 19:20:49 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+2023-10-29 19:56:30 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+2023-10-29 20:24:19 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 20:26:05 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.1
+2023-10-29 20:42:17 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.1
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 20:42:52 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
+2023-10-29 20:50:56 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 20:52:03 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_raw
+--------------------------------------------------------
+2023-10-29 20:57:06 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_raw
+2023-10-29 21:38:23 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_raw
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 21:39:06 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.1
+2023-10-29 21:54:14 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.1
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 21:54:43 - Started command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.5
+2023-10-29 22:01:27 - Completed command: python3 tcp_client_pcd.py Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_pcd_voxel_0.5
+--------------------------------------------------------

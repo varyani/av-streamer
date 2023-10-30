@@ -1,0 +1,63 @@
+--------------------------------------------------------
+2023-10-29 22:13:08 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-29 22:13:08
+End Time: 2023-10-29 22:13:09
+--------------------------------------
+2023-10-29 22:13:09 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 22:18:29 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-29 22:18:29
+End Time: 2023-10-29 22:23:33
+--------------------------------------
+2023-10-29 22:23:33 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 22:24:10 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h265 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h265 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_h265.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-29 22:24:10
+End Time: 2023-10-29 22:29:13
+--------------------------------------
+2023-10-29 22:29:13 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos h265 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 22:29:49 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos mjpeg tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos mjpeg tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_mjpeg.avi" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-29 22:29:49
+End Time: 2023-10-29 22:34:53
+--------------------------------------
+2023-10-29 22:34:53 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos mjpeg tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 22:35:20 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr h264 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr h264 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr/output_h264.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-29 22:35:20
+End Time: 2023-10-29 22:40:24
+--------------------------------------
+2023-10-29 22:40:24 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr h264 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 22:41:01 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr h265 tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr h265 tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr/output_h265.mp4" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-29 22:41:01
+End Time: 2023-10-29 22:46:05
+--------------------------------------
+2023-10-29 22:46:05 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr h265 tcp
+--------------------------------------------------------
+--------------------------------------------------------
+2023-10-29 22:46:45 - Started command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr mjpeg tcp
+Bash command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr mjpeg tcp
+FFmpeg Command: ffmpeg -re -i "/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr/output_mjpeg.avi" -c copy -rtsp_transport "tcp" -f rtsp "rtsp://15.181.49.118:8554/mystream"
+Start Time: 2023-10-29 22:46:45
+End Time: 2023-10-29 23:03:21
+--------------------------------------
+2023-10-29 23:03:21 - Completed command: ./stream_video.sh Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_merged_videos_fl_f_fr mjpeg tcp
+--------------------------------------------------------
