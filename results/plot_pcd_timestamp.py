@@ -15,7 +15,7 @@ except FileNotFoundError:
     print(f"File '{csv_file_name}' not found.")
     sys.exit(1)
 
-df["point_cloud_number"] = df["File Name"].str.extract(r'(\d+)\.pcd$').astype(int)
+df["point_cloud_number"] = df["File Number"]
 df["Actual Display Time"] = df["Actual Display Time"].apply(lambda x: datetime.fromtimestamp(x))
 df["Ideal Display Time"] = df["Ideal Display Time"].apply(lambda x: datetime.fromtimestamp(x))
 
