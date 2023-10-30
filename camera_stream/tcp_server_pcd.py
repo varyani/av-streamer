@@ -6,7 +6,7 @@ import os
 
 # Server settings
 host = '0.0.0.0'
-port = 12355
+port = 12356
 buffer_size = 1024
 csv_filename = None
 first_pcd_available_time = 0
@@ -67,11 +67,6 @@ try:
 
 except KeyboardInterrupt:
     print("Ctrl+C pressed. Closing sockets...")
-
-finally:
-    # Close the client socket and server socket
     client_socket.close()
     server_socket.close()
-
-
     sys.exit(0)
