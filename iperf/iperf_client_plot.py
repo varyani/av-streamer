@@ -2,7 +2,7 @@ import re
 import matplotlib.pyplot as plt
 
 # Specify the input text file
-text_file = "iperf-tmobile-loop3-client-exp3.txt"
+text_file = "iperf-tmobile-loop2-client-exp3.txt"
 
 # Read the data from the text file
 with open(text_file, "r") as file:
