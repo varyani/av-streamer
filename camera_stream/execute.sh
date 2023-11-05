@@ -3,7 +3,7 @@
 folder_name="Day4/WinonaToMinneapolis"
 bag_name="drive_mn_2022-08-18-12-25-35_0"
 
-# $1 is command no and $2 is provider 
+# $1 is command no and $2 is provider
 
 commands=(
     "./stream_video.sh ${folder_name}/${bag_name}_cam_f_videos h264 tcp"
