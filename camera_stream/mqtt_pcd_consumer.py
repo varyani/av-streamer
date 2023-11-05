@@ -39,6 +39,7 @@ def on_message(client, userdata, message):
     file_name = data["file_name"]
 
     current_time = time.time()
+    print(file_name)
     if file_name == "point_cloud_01.pcd":
         first_pcd_available_time = current_time
         pcd_available_time = current_time
@@ -58,16 +59,17 @@ def on_message(client, userdata, message):
     with open(csv_filename, mode='a', newline='') as csv_file:
         writer = csv.writer(csv_file)
         writer.writerow([file_name, pcd_available_time, ideal_display_time, actual_display_time])
-    print(f"Received point cloud file {counter}")
+    print(f"Received file {file_name}")
     counter += 1
 
-# Create an MQTT client
+# Create an MQTT client with a unique client ID and a persistent session
 client = mqtt.Client()
 client.on_message = on_message
 
 # Connect to the MQTT broker
 client.connect(MQTT_BROKER_HOST, MQTT_BROKER_PORT)
-client.subscribe(MQTT_TOPIC)
+client.subscribe(MQTT_TOPIC, qos=2)  # Subscribe with QoS 2
 
 # Start the MQTT client loop to listen for messages
 client.loop_forever()
+

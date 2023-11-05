@@ -1,37 +1,73 @@
 import socket
+import sys
+import time
+import csv
+import os
 
-def start_server(server_ip, server_port):
-    server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-    server_socket.bind((server_ip, server_port))
-    server_socket.listen(1)  # Listen for one incoming connection at a time
+# Server settings
+host = '0.0.0.0'
+port = 12356
+buffer_size = 1024
+csv_filename = None
+first_pcd_available_time = 0
+csv_data = []
 
-    print(f"Server is listening on {server_ip}:{server_port}")
+# Create a socket and bind it to the host and port
+server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+server_socket.bind((host, port))
+
+def generate_csv_filename():
+    global csv_filename
+    csv_counter = 1
+    csv_filename = f'../results/point_cloud_receiver_stats_{csv_counter}.csv'
+    # Check if the file exists
+    while os.path.isfile(csv_filename):
+        csv_counter += 1  # Increment the counter if the file exists
+        csv_filename = f'../results/point_cloud_receiver_stats_{csv_counter}.csv'
+
+try:
+    # Listen for incoming connections
+    server_socket.listen(1)
+    print(f"Server is listening on {host}:{port}")
 
     while True:
+        # Accept a client connection
         client_socket, client_address = server_socket.accept()
-        print(f"Connection established with {client_address}")
+        print(f"Accepted connection from {client_address}")
 
-        # Receive data from the client
-        file_data = b''
+        counter = 1
+        csv_data = []
         while True:
-            chunk = client_socket.recv(4096)
-            if not chunk:
+            data = client_socket.recv(buffer_size)
+            if not data:
                 break
-            file_data += chunk
+            if "# .PCD" in data.decode('utf-8'):
+                current_time = time.time()
+                if counter == 1:
+                    first_pcd_available_time = current_time
+                    pcd_available_time = current_time
+                    ideal_display_time = current_time
+                    actual_display_time = current_time
+                else:
+                    pcd_available_time = current_time
+                    ideal_display_time = first_pcd_available_time + ((counter - 1) * 0.1)
+                    actual_display_time = pcd_available_time if pcd_available_time > ideal_display_time else ideal_display_time
 
-        # Split the received data into file name and content
-        # parts = file_data.split(b'\0')
-        # if len(parts) == 2:
-        #     file_name = parts[0].decode()
-        #     print(f"Received file: {file_name}")
-        # else:
-        #     print("Received invalid data")
-        print("received file")
+                csv_data.append([counter, pcd_available_time, ideal_display_time, actual_display_time])
+                counter += 1
 
-        client_socket.close()
 
-if __name__ == '__main__':
-    server_ip = "0.0.0.0"  # Set the server IP address here (0.0.0.0 listens on all available network interfaces)
-    server_port = 12347  # Set the server port to match the client
+        # Write the data to a CSV file
+        generate_csv_filename()
+        with open(csv_filename, mode='w', newline='') as csv_file:
+            writer = csv.writer(csv_file)
+            writer.writerow(["File Number", "Point Cloud Available Time", "Ideal Display Time", "Actual Display Time"])
+            writer.writerows(csv_data)
 
-    start_server(server_ip, server_port)
+    print(f"Data written to {csv_filename}")
+
+except KeyboardInterrupt:
+    print("Ctrl+C pressed. Closing sockets...")
+    client_socket.close()
+    server_socket.close()
+    sys.exit(0)
