@@ -41,7 +41,7 @@ try:
             data = client_socket.recv(buffer_size)
             if not data:
                 break
-            if "# .PCD" in data.decode('utf-8'):
+            if b'\x01' in data:
                 current_time = time.time()
                 if counter == 1:
                     first_pcd_available_time = current_time
