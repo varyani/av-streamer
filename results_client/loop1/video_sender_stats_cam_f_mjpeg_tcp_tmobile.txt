@@ -1,1200 +1,0 @@
-ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
-  built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
-  configuration: --prefix=/usr --extra-version=0ubuntu0.22.04.1 --toolchain=hardened --libdir=/usr/lib/aarch64-linux-gnu --incdir=/usr/include/aarch64-linux-gnu --arch=arm64 --enable-gpl --disable-stripping --enable-gnutls --enable-ladspa --enable-libaom --enable-libass --enable-libbluray --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libgme --enable-libgsm --enable-libjack --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-libpulse --enable-librabbitmq --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libsrt --enable-libssh --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-libzmq --enable-libzvbi --enable-lv2 --enable-omx --enable-openal --enable-opencl --enable-opengl --enable-sdl2 --enable-pocketsphinx --enable-librsvg --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-libx264 --enable-shared
-  libavutil      56. 70.100 / 56. 70.100
-  libavcodec     58.134.100 / 58.134.100
-  libavformat    58. 76.100 / 58. 76.100
-  libavdevice    58. 13.100 / 58. 13.100
-  libavfilter     7.110.100 /  7.110.100
-  libswscale      5.  9.100 /  5.  9.100
-  libswresample   3.  9.100 /  3.  9.100
-  libpostproc    55.  9.100 / 55.  9.100
-Input #0, avi, from '/media/nitin/nitin/extracted/Day4/WinonaToMinneapolis/drive_mn_2022-08-18-12-25-35_0_cam_f_videos/output_mjpeg.avi':
-  Metadata:
-    software        : Lavf58.29.100
-  Duration: 00:05:03.20, start: 0.000000, bitrate: 24994 kb/s
-  Stream #0:0: Video: mjpeg (Baseline) (MJPG / 0x47504A4D), yuvj420p(pc, bt470bg/unknown/unknown), 1024x768 [SAR 1:1 DAR 4:3], 24991 kb/s, 30 fps, 30 tbr, 30 tbn, 30 tbc
-Output #0, rtsp, to 'rtsp://15.181.49.40:8554/mystream':
-  Metadata:
-    software        : Lavf58.29.100
-    encoder         : Lavf58.76.100
-  Stream #0:0: Video: mjpeg (Baseline) (MJPG / 0x47504A4D), yuvj420p(pc, bt470bg/unknown/unknown), 1024x768 [SAR 1:1 DAR 4:3], q=2-31, 24991 kb/s, 30 fps, 30 tbr, 90k tbn, 30 tbc
-Stream mapping:
-  Stream #0:0 -> #0:0 (copy)
-Press [q] to stop, [?] for help
-[rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-frame=    1 fps=0.0 q=-1.0 size=N/A time=00:00:00.00 bitrate=N/A speed=  11x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 29 times
-frame=   31 fps=0.0 q=-1.0 size=N/A time=00:00:01.00 bitrate=N/A speed=1.99x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=   46 fps= 46 q=-1.0 size=N/A time=00:00:01.50 bitrate=N/A speed=1.49x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=   62 fps= 41 q=-1.0 size=N/A time=00:00:02.03 bitrate=N/A speed=1.34x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=   77 fps= 38 q=-1.0 size=N/A time=00:00:02.53 bitrate=N/A speed=1.26x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=   92 fps= 37 q=-1.0 size=N/A time=00:00:03.03 bitrate=N/A speed= 1.2x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  107 fps= 35 q=-1.0 size=N/A time=00:00:03.53 bitrate=N/A speed=1.17x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  122 fps= 35 q=-1.0 size=N/A time=00:00:04.03 bitrate=N/A speed=1.14x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  137 fps= 34 q=-1.0 size=N/A time=00:00:04.53 bitrate=N/A speed=1.12x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  152 fps= 34 q=-1.0 size=N/A time=00:00:05.03 bitrate=N/A speed=1.11x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  167 fps= 33 q=-1.0 size=N/A time=00:00:05.53 bitrate=N/A speed= 1.1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  182 fps= 33 q=-1.0 size=N/A time=00:00:06.03 bitrate=N/A speed=1.09x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  198 fps= 33 q=-1.0 size=N/A time=00:00:06.56 bitrate=N/A speed=1.09x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  213 fps= 33 q=-1.0 size=N/A time=00:00:07.06 bitrate=N/A speed=1.08x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  228 fps= 32 q=-1.0 size=N/A time=00:00:07.56 bitrate=N/A speed=1.07x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  243 fps= 32 q=-1.0 size=N/A time=00:00:08.06 bitrate=N/A speed=1.07x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  258 fps= 32 q=-1.0 size=N/A time=00:00:08.56 bitrate=N/A speed=1.06x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  273 fps= 32 q=-1.0 size=N/A time=00:00:09.06 bitrate=N/A speed=1.06x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  288 fps= 32 q=-1.0 size=N/A time=00:00:09.56 bitrate=N/A speed=1.06x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  303 fps= 32 q=-1.0 size=N/A time=00:00:10.06 bitrate=N/A speed=1.05x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  318 fps= 32 q=-1.0 size=N/A time=00:00:10.56 bitrate=N/A speed=1.05x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  334 fps= 32 q=-1.0 size=N/A time=00:00:11.10 bitrate=N/A speed=1.05x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  349 fps= 31 q=-1.0 size=N/A time=00:00:11.60 bitrate=N/A speed=1.05x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  364 fps= 31 q=-1.0 size=N/A time=00:00:12.10 bitrate=N/A speed=1.04x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  379 fps= 31 q=-1.0 size=N/A time=00:00:12.60 bitrate=N/A speed=1.04x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  394 fps= 31 q=-1.0 size=N/A time=00:00:13.10 bitrate=N/A speed=1.04x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  409 fps= 31 q=-1.0 size=N/A time=00:00:13.60 bitrate=N/A speed=1.04x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  424 fps= 31 q=-1.0 size=N/A time=00:00:14.10 bitrate=N/A speed=1.04x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  439 fps= 31 q=-1.0 size=N/A time=00:00:14.60 bitrate=N/A speed=1.04x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  455 fps= 31 q=-1.0 size=N/A time=00:00:15.13 bitrate=N/A speed=1.04x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  470 fps= 31 q=-1.0 size=N/A time=00:00:15.63 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  485 fps= 31 q=-1.0 size=N/A time=00:00:16.13 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  500 fps= 31 q=-1.0 size=N/A time=00:00:16.63 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  516 fps= 31 q=-1.0 size=N/A time=00:00:17.16 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  531 fps= 31 q=-1.0 size=N/A time=00:00:17.66 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  546 fps= 31 q=-1.0 size=N/A time=00:00:18.16 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  561 fps= 31 q=-1.0 size=N/A time=00:00:18.66 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  576 fps= 31 q=-1.0 size=N/A time=00:00:19.16 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  591 fps= 31 q=-1.0 size=N/A time=00:00:19.66 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  606 fps= 31 q=-1.0 size=N/A time=00:00:20.16 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  622 fps= 31 q=-1.0 size=N/A time=00:00:20.70 bitrate=N/A speed=1.03x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  637 fps= 31 q=-1.0 size=N/A time=00:00:21.20 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  652 fps= 31 q=-1.0 size=N/A time=00:00:21.70 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  667 fps= 31 q=-1.0 size=N/A time=00:00:22.20 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  682 fps= 31 q=-1.0 size=N/A time=00:00:22.70 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  697 fps= 31 q=-1.0 size=N/A time=00:00:23.20 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  712 fps= 31 q=-1.0 size=N/A time=00:00:23.70 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  728 fps= 31 q=-1.0 size=N/A time=00:00:24.23 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  743 fps= 31 q=-1.0 size=N/A time=00:00:24.73 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  758 fps= 31 q=-1.0 size=N/A time=00:00:25.23 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  773 fps= 31 q=-1.0 size=N/A time=00:00:25.73 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  788 fps= 31 q=-1.0 size=N/A time=00:00:26.23 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  803 fps= 31 q=-1.0 size=N/A time=00:00:26.73 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  818 fps= 31 q=-1.0 size=N/A time=00:00:27.23 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  833 fps= 31 q=-1.0 size=N/A time=00:00:27.73 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  849 fps= 31 q=-1.0 size=N/A time=00:00:28.26 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  864 fps= 31 q=-1.0 size=N/A time=00:00:28.76 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  879 fps= 31 q=-1.0 size=N/A time=00:00:29.26 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  894 fps= 31 q=-1.0 size=N/A time=00:00:29.76 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  909 fps= 31 q=-1.0 size=N/A time=00:00:30.26 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame=  925 fps= 31 q=-1.0 size=N/A time=00:00:30.80 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  940 fps= 31 q=-1.0 size=N/A time=00:00:31.30 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  955 fps= 31 q=-1.0 size=N/A time=00:00:31.80 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  970 fps= 31 q=-1.0 size=N/A time=00:00:32.30 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame=  985 fps= 30 q=-1.0 size=N/A time=00:00:32.80 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 1001 fps= 31 q=-1.0 size=N/A time=00:00:33.33 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1016 fps= 30 q=-1.0 size=N/A time=00:00:33.83 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1031 fps= 30 q=-1.0 size=N/A time=00:00:34.33 bitrate=N/A speed=1.02x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1046 fps= 30 q=-1.0 size=N/A time=00:00:34.83 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1061 fps= 30 q=-1.0 size=N/A time=00:00:35.33 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1076 fps= 30 q=-1.0 size=N/A time=00:00:35.83 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 1092 fps= 30 q=-1.0 size=N/A time=00:00:36.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1107 fps= 30 q=-1.0 size=N/A time=00:00:36.86 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1122 fps= 30 q=-1.0 size=N/A time=00:00:37.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1137 fps= 30 q=-1.0 size=N/A time=00:00:37.86 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1152 fps= 30 q=-1.0 size=N/A time=00:00:38.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1167 fps= 30 q=-1.0 size=N/A time=00:00:38.86 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1182 fps= 30 q=-1.0 size=N/A time=00:00:39.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1197 fps= 30 q=-1.0 size=N/A time=00:00:39.86 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1212 fps= 30 q=-1.0 size=N/A time=00:00:40.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1227 fps= 30 q=-1.0 size=N/A time=00:00:40.86 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1242 fps= 30 q=-1.0 size=N/A time=00:00:41.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 1258 fps= 30 q=-1.0 size=N/A time=00:00:41.90 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1273 fps= 30 q=-1.0 size=N/A time=00:00:42.40 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1288 fps= 30 q=-1.0 size=N/A time=00:00:42.90 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1303 fps= 30 q=-1.0 size=N/A time=00:00:43.40 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1318 fps= 30 q=-1.0 size=N/A time=00:00:43.90 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1333 fps= 30 q=-1.0 size=N/A time=00:00:44.40 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 1349 fps= 30 q=-1.0 size=N/A time=00:00:44.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1364 fps= 30 q=-1.0 size=N/A time=00:00:45.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1379 fps= 30 q=-1.0 size=N/A time=00:00:45.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1394 fps= 30 q=-1.0 size=N/A time=00:00:46.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1409 fps= 30 q=-1.0 size=N/A time=00:00:46.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1424 fps= 30 q=-1.0 size=N/A time=00:00:47.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1439 fps= 30 q=-1.0 size=N/A time=00:00:47.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1454 fps= 30 q=-1.0 size=N/A time=00:00:48.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1469 fps= 30 q=-1.0 size=N/A time=00:00:48.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 1485 fps= 30 q=-1.0 size=N/A time=00:00:49.46 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1500 fps= 30 q=-1.0 size=N/A time=00:00:49.96 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1515 fps= 30 q=-1.0 size=N/A time=00:00:50.46 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1530 fps= 30 q=-1.0 size=N/A time=00:00:50.96 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1545 fps= 30 q=-1.0 size=N/A time=00:00:51.46 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1560 fps= 30 q=-1.0 size=N/A time=00:00:51.96 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1575 fps= 30 q=-1.0 size=N/A time=00:00:52.46 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1590 fps= 30 q=-1.0 size=N/A time=00:00:52.96 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 1606 fps= 30 q=-1.0 size=N/A time=00:00:53.50 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1621 fps= 30 q=-1.0 size=N/A time=00:00:54.00 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1636 fps= 30 q=-1.0 size=N/A time=00:00:54.50 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1651 fps= 30 q=-1.0 size=N/A time=00:00:55.00 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1666 fps= 30 q=-1.0 size=N/A time=00:00:55.50 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1681 fps= 30 q=-1.0 size=N/A time=00:00:56.00 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 1697 fps= 30 q=-1.0 size=N/A time=00:00:56.53 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1712 fps= 30 q=-1.0 size=N/A time=00:00:57.03 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1727 fps= 30 q=-1.0 size=N/A time=00:00:57.53 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1742 fps= 30 q=-1.0 size=N/A time=00:00:58.03 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1757 fps= 30 q=-1.0 size=N/A time=00:00:58.53 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1772 fps= 30 q=-1.0 size=N/A time=00:00:59.03 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1787 fps= 30 q=-1.0 size=N/A time=00:00:59.53 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1802 fps= 30 q=-1.0 size=N/A time=00:01:00.03 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1817 fps= 30 q=-1.0 size=N/A time=00:01:00.53 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1832 fps= 30 q=-1.0 size=N/A time=00:01:01.03 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 1844 fps= 30 q=-1.0 size=N/A time=00:01:01.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 1858 fps= 30 q=-1.0 size=N/A time=00:01:01.90 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 1870 fps= 30 q=-1.0 size=N/A time=00:01:02.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 1882 fps= 30 q=-1.0 size=N/A time=00:01:02.70 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 1897 fps= 30 q=-1.0 size=N/A time=00:01:03.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 1907 fps= 30 q=-1.0 size=N/A time=00:01:03.53 bitrate=N/A speed=0.997x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 7 times
-frame= 1915 fps= 30 q=-1.0 size=N/A time=00:01:03.80 bitrate=N/A speed=0.993x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 5 times
-frame= 1921 fps= 30 q=-1.0 size=N/A time=00:01:04.00 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 4 times
-frame= 1926 fps= 29 q=-1.0 size=N/A time=00:01:04.16 bitrate=N/A speed=0.979x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 1939 fps= 29 q=-1.0 size=N/A time=00:01:04.60 bitrate=N/A speed=0.978x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 1956 fps= 29 q=-1.0 size=N/A time=00:01:05.16 bitrate=N/A speed=0.979x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 17 times
-frame= 1974 fps= 29 q=-1.0 size=N/A time=00:01:05.76 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 21 times
-frame= 1996 fps= 30 q=-1.0 size=N/A time=00:01:06.50 bitrate=N/A speed=0.984x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 19 times
-frame= 2016 fps= 30 q=-1.0 size=N/A time=00:01:07.16 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 17 times
-frame= 2034 fps= 30 q=-1.0 size=N/A time=00:01:07.76 bitrate=N/A speed=0.988x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2049 fps= 30 q=-1.0 size=N/A time=00:01:08.26 bitrate=N/A speed=0.988x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2065 fps= 30 q=-1.0 size=N/A time=00:01:08.80 bitrate=N/A speed=0.988x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 2077 fps= 30 q=-1.0 size=N/A time=00:01:09.20 bitrate=N/A speed=0.986x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 2089 fps= 30 q=-1.0 size=N/A time=00:01:09.60 bitrate=N/A speed=0.985x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 2106 fps= 30 q=-1.0 size=N/A time=00:01:10.16 bitrate=N/A speed=0.986x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 18 times
-frame= 2125 fps= 30 q=-1.0 size=N/A time=00:01:10.80 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 17 times
-frame= 2143 fps= 30 q=-1.0 size=N/A time=00:01:11.40 bitrate=N/A speed=0.989x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 20 times
-frame= 2164 fps= 30 q=-1.0 size=N/A time=00:01:12.10 bitrate=N/A speed=0.992x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 26 times
-frame= 2191 fps= 30 q=-1.0 size=N/A time=00:01:13.00 bitrate=N/A speed=0.997x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 28 times
-frame= 2220 fps= 30 q=-1.0 size=N/A time=00:01:13.96 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 22 times
-frame= 2243 fps= 30 q=-1.0 size=N/A time=00:01:14.73 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2259 fps= 30 q=-1.0 size=N/A time=00:01:15.26 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2274 fps= 30 q=-1.0 size=N/A time=00:01:15.76 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2289 fps= 30 q=-1.0 size=N/A time=00:01:16.26 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2304 fps= 30 q=-1.0 size=N/A time=00:01:16.76 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2319 fps= 30 q=-1.0 size=N/A time=00:01:17.26 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2334 fps= 30 q=-1.0 size=N/A time=00:01:17.76 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2349 fps= 30 q=-1.0 size=N/A time=00:01:18.26 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2364 fps= 30 q=-1.0 size=N/A time=00:01:18.76 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2379 fps= 30 q=-1.0 size=N/A time=00:01:19.26 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2394 fps= 30 q=-1.0 size=N/A time=00:01:19.76 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2410 fps= 30 q=-1.0 size=N/A time=00:01:20.30 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2425 fps= 30 q=-1.0 size=N/A time=00:01:20.80 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2440 fps= 30 q=-1.0 size=N/A time=00:01:21.30 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2455 fps= 30 q=-1.0 size=N/A time=00:01:21.80 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2470 fps= 30 q=-1.0 size=N/A time=00:01:22.30 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2485 fps= 30 q=-1.0 size=N/A time=00:01:22.80 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2500 fps= 30 q=-1.0 size=N/A time=00:01:23.30 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2516 fps= 30 q=-1.0 size=N/A time=00:01:23.83 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2531 fps= 30 q=-1.0 size=N/A time=00:01:24.33 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2546 fps= 30 q=-1.0 size=N/A time=00:01:24.83 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2561 fps= 30 q=-1.0 size=N/A time=00:01:25.33 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2576 fps= 30 q=-1.0 size=N/A time=00:01:25.83 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2592 fps= 30 q=-1.0 size=N/A time=00:01:26.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2607 fps= 30 q=-1.0 size=N/A time=00:01:26.86 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2622 fps= 30 q=-1.0 size=N/A time=00:01:27.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2637 fps= 30 q=-1.0 size=N/A time=00:01:27.86 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2652 fps= 30 q=-1.0 size=N/A time=00:01:28.36 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2668 fps= 30 q=-1.0 size=N/A time=00:01:28.90 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2683 fps= 30 q=-1.0 size=N/A time=00:01:29.40 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2698 fps= 30 q=-1.0 size=N/A time=00:01:29.90 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2713 fps= 30 q=-1.0 size=N/A time=00:01:30.40 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2728 fps= 30 q=-1.0 size=N/A time=00:01:30.90 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2743 fps= 30 q=-1.0 size=N/A time=00:01:31.40 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2758 fps= 30 q=-1.0 size=N/A time=00:01:31.90 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2773 fps= 30 q=-1.0 size=N/A time=00:01:32.40 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2789 fps= 30 q=-1.0 size=N/A time=00:01:32.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2804 fps= 30 q=-1.0 size=N/A time=00:01:33.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2819 fps= 30 q=-1.0 size=N/A time=00:01:33.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2834 fps= 30 q=-1.0 size=N/A time=00:01:34.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2849 fps= 30 q=-1.0 size=N/A time=00:01:34.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2864 fps= 30 q=-1.0 size=N/A time=00:01:35.43 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2879 fps= 30 q=-1.0 size=N/A time=00:01:35.93 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2895 fps= 30 q=-1.0 size=N/A time=00:01:36.46 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2910 fps= 30 q=-1.0 size=N/A time=00:01:36.96 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2925 fps= 30 q=-1.0 size=N/A time=00:01:37.46 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2940 fps= 30 q=-1.0 size=N/A time=00:01:37.96 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2955 fps= 30 q=-1.0 size=N/A time=00:01:38.46 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 2970 fps= 30 q=-1.0 size=N/A time=00:01:38.96 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 2986 fps= 30 q=-1.0 size=N/A time=00:01:39.50 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3001 fps= 30 q=-1.0 size=N/A time=00:01:40.00 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3016 fps= 30 q=-1.0 size=N/A time=00:01:40.50 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3031 fps= 30 q=-1.0 size=N/A time=00:01:41.00 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3046 fps= 30 q=-1.0 size=N/A time=00:01:41.50 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3061 fps= 30 q=-1.0 size=N/A time=00:01:42.00 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3076 fps= 30 q=-1.0 size=N/A time=00:01:42.50 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3091 fps= 30 q=-1.0 size=N/A time=00:01:43.00 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3106 fps= 30 q=-1.0 size=N/A time=00:01:43.50 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3121 fps= 30 q=-1.0 size=N/A time=00:01:44.00 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3137 fps= 30 q=-1.0 size=N/A time=00:01:44.53 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3152 fps= 30 q=-1.0 size=N/A time=00:01:45.03 bitrate=N/A speed=1.01x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3167 fps= 30 q=-1.0 size=N/A time=00:01:45.53 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3182 fps= 30 q=-1.0 size=N/A time=00:01:46.03 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3197 fps= 30 q=-1.0 size=N/A time=00:01:46.53 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3212 fps= 30 q=-1.0 size=N/A time=00:01:47.03 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3227 fps= 30 q=-1.0 size=N/A time=00:01:47.53 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3242 fps= 30 q=-1.0 size=N/A time=00:01:48.03 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3258 fps= 30 q=-1.0 size=N/A time=00:01:48.56 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3273 fps= 30 q=-1.0 size=N/A time=00:01:49.06 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3288 fps= 30 q=-1.0 size=N/A time=00:01:49.56 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3303 fps= 30 q=-1.0 size=N/A time=00:01:50.06 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3318 fps= 30 q=-1.0 size=N/A time=00:01:50.56 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3334 fps= 30 q=-1.0 size=N/A time=00:01:51.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3349 fps= 30 q=-1.0 size=N/A time=00:01:51.60 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3364 fps= 30 q=-1.0 size=N/A time=00:01:52.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3379 fps= 30 q=-1.0 size=N/A time=00:01:52.60 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3394 fps= 30 q=-1.0 size=N/A time=00:01:53.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3409 fps= 30 q=-1.0 size=N/A time=00:01:53.60 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3424 fps= 30 q=-1.0 size=N/A time=00:01:54.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3440 fps= 30 q=-1.0 size=N/A time=00:01:54.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3455 fps= 30 q=-1.0 size=N/A time=00:01:55.13 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3470 fps= 30 q=-1.0 size=N/A time=00:01:55.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3485 fps= 30 q=-1.0 size=N/A time=00:01:56.13 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3500 fps= 30 q=-1.0 size=N/A time=00:01:56.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3515 fps= 30 q=-1.0 size=N/A time=00:01:57.13 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3530 fps= 30 q=-1.0 size=N/A time=00:01:57.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3546 fps= 30 q=-1.0 size=N/A time=00:01:58.16 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3561 fps= 30 q=-1.0 size=N/A time=00:01:58.66 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3576 fps= 30 q=-1.0 size=N/A time=00:01:59.16 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3591 fps= 30 q=-1.0 size=N/A time=00:01:59.66 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3607 fps= 30 q=-1.0 size=N/A time=00:02:00.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3622 fps= 30 q=-1.0 size=N/A time=00:02:00.70 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3637 fps= 30 q=-1.0 size=N/A time=00:02:01.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3652 fps= 30 q=-1.0 size=N/A time=00:02:01.70 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3667 fps= 30 q=-1.0 size=N/A time=00:02:02.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3682 fps= 30 q=-1.0 size=N/A time=00:02:02.70 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3697 fps= 30 q=-1.0 size=N/A time=00:02:03.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3713 fps= 30 q=-1.0 size=N/A time=00:02:03.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3728 fps= 30 q=-1.0 size=N/A time=00:02:04.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3743 fps= 30 q=-1.0 size=N/A time=00:02:04.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3758 fps= 30 q=-1.0 size=N/A time=00:02:05.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3773 fps= 30 q=-1.0 size=N/A time=00:02:05.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3788 fps= 30 q=-1.0 size=N/A time=00:02:06.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3803 fps= 30 q=-1.0 size=N/A time=00:02:06.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3818 fps= 30 q=-1.0 size=N/A time=00:02:07.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3833 fps= 30 q=-1.0 size=N/A time=00:02:07.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3849 fps= 30 q=-1.0 size=N/A time=00:02:08.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3864 fps= 30 q=-1.0 size=N/A time=00:02:08.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3879 fps= 30 q=-1.0 size=N/A time=00:02:09.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3894 fps= 30 q=-1.0 size=N/A time=00:02:09.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3909 fps= 30 q=-1.0 size=N/A time=00:02:10.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3924 fps= 30 q=-1.0 size=N/A time=00:02:10.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3939 fps= 30 q=-1.0 size=N/A time=00:02:11.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3954 fps= 30 q=-1.0 size=N/A time=00:02:11.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 3970 fps= 30 q=-1.0 size=N/A time=00:02:12.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 3985 fps= 30 q=-1.0 size=N/A time=00:02:12.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4000 fps= 30 q=-1.0 size=N/A time=00:02:13.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4015 fps= 30 q=-1.0 size=N/A time=00:02:13.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4030 fps= 30 q=-1.0 size=N/A time=00:02:14.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4045 fps= 30 q=-1.0 size=N/A time=00:02:14.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4060 fps= 30 q=-1.0 size=N/A time=00:02:15.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4075 fps= 30 q=-1.0 size=N/A time=00:02:15.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4090 fps= 30 q=-1.0 size=N/A time=00:02:16.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4105 fps= 30 q=-1.0 size=N/A time=00:02:16.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4121 fps= 30 q=-1.0 size=N/A time=00:02:17.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4136 fps= 30 q=-1.0 size=N/A time=00:02:17.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4151 fps= 30 q=-1.0 size=N/A time=00:02:18.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4166 fps= 30 q=-1.0 size=N/A time=00:02:18.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4181 fps= 30 q=-1.0 size=N/A time=00:02:19.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4196 fps= 30 q=-1.0 size=N/A time=00:02:19.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4211 fps= 30 q=-1.0 size=N/A time=00:02:20.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4226 fps= 30 q=-1.0 size=N/A time=00:02:20.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4241 fps= 30 q=-1.0 size=N/A time=00:02:21.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4256 fps= 30 q=-1.0 size=N/A time=00:02:21.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4271 fps= 30 q=-1.0 size=N/A time=00:02:22.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 4285 fps= 30 q=-1.0 size=N/A time=00:02:22.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4301 fps= 30 q=-1.0 size=N/A time=00:02:23.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 4318 fps= 30 q=-1.0 size=N/A time=00:02:23.90 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 4332 fps= 30 q=-1.0 size=N/A time=00:02:24.36 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 7 times
-frame= 4340 fps= 30 q=-1.0 size=N/A time=00:02:24.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 4347 fps= 30 q=-1.0 size=N/A time=00:02:24.86 bitrate=N/A speed=0.999x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 7 times
-frame= 4355 fps= 30 q=-1.0 size=N/A time=00:02:25.13 bitrate=N/A speed=0.997x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 4 times
-frame= 4360 fps= 30 q=-1.0 size=N/A time=00:02:25.30 bitrate=N/A speed=0.995x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 2 times
-frame= 4363 fps= 30 q=-1.0 size=N/A time=00:02:25.40 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4378 fps= 30 q=-1.0 size=N/A time=00:02:25.90 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4393 fps= 30 q=-1.0 size=N/A time=00:02:26.40 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4409 fps= 30 q=-1.0 size=N/A time=00:02:26.93 bitrate=N/A speed=0.988x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 4420 fps= 30 q=-1.0 size=N/A time=00:02:27.30 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 4427 fps= 30 q=-1.0 size=N/A time=00:02:27.53 bitrate=N/A speed=0.985x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 3 times
-frame= 4431 fps= 29 q=-1.0 size=N/A time=00:02:27.66 bitrate=N/A speed=0.979x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 4441 fps= 29 q=-1.0 size=N/A time=00:02:28.00 bitrate=N/A speed=0.978x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 4448 fps= 29 q=-1.0 size=N/A time=00:02:28.23 bitrate=N/A speed=0.976x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 5 times
-frame= 4454 fps= 29 q=-1.0 size=N/A time=00:02:28.43 bitrate=N/A speed=0.974x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 5 times
-frame= 4460 fps= 29 q=-1.0 size=N/A time=00:02:28.63 bitrate=N/A speed=0.972x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 4467 fps= 29 q=-1.0 size=N/A time=00:02:28.86 bitrate=N/A speed=0.97x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 4477 fps= 29 q=-1.0 size=N/A time=00:02:29.20 bitrate=N/A speed=0.969x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 5 times
-frame= 4483 fps= 29 q=-1.0 size=N/A time=00:02:29.40 bitrate=N/A speed=0.967x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 3 times
-frame= 4487 fps= 29 q=-1.0 size=N/A time=00:02:29.53 bitrate=N/A speed=0.964x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 3 times
-frame= 4491 fps= 29 q=-1.0 size=N/A time=00:02:29.66 bitrate=N/A speed=0.962x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 2 times
-frame= 4494 fps= 29 q=-1.0 size=N/A time=00:02:29.76 bitrate=N/A speed=0.956x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 4503 fps= 29 q=-1.0 size=N/A time=00:02:30.06 bitrate=N/A speed=0.954x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 3 times
-frame= 4507 fps= 29 q=-1.0 size=N/A time=00:02:30.20 bitrate=N/A speed=0.951x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-frame= 4508 fps= 28 q=-1.0 size=N/A time=00:02:30.23 bitrate=N/A speed=0.947x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 4522 fps= 28 q=-1.0 size=N/A time=00:02:30.70 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4537 fps= 28 q=-1.0 size=N/A time=00:02:31.20 bitrate=N/A speed=0.947x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 4551 fps= 28 q=-1.0 size=N/A time=00:02:31.66 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 4561 fps= 28 q=-1.0 size=N/A time=00:02:32.00 bitrate=N/A speed=0.945x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 4571 fps= 28 q=-1.0 size=N/A time=00:02:32.33 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 4582 fps= 28 q=-1.0 size=N/A time=00:02:32.70 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 4594 fps= 28 q=-1.0 size=N/A time=00:02:33.10 bitrate=N/A speed=0.942x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 4611 fps= 28 q=-1.0 size=N/A time=00:02:33.66 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 4628 fps= 28 q=-1.0 size=N/A time=00:02:34.23 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4643 fps= 28 q=-1.0 size=N/A time=00:02:34.73 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4659 fps= 28 q=-1.0 size=N/A time=00:02:35.26 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 4676 fps= 28 q=-1.0 size=N/A time=00:02:35.83 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4691 fps= 28 q=-1.0 size=N/A time=00:02:36.33 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 4704 fps= 28 q=-1.0 size=N/A time=00:02:36.76 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 4716 fps= 28 q=-1.0 size=N/A time=00:02:37.16 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 4730 fps= 28 q=-1.0 size=N/A time=00:02:37.63 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4746 fps= 28 q=-1.0 size=N/A time=00:02:38.16 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4762 fps= 28 q=-1.0 size=N/A time=00:02:38.70 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 18 times
-frame= 4781 fps= 28 q=-1.0 size=N/A time=00:02:39.33 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 4795 fps= 28 q=-1.0 size=N/A time=00:02:39.80 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4811 fps= 28 q=-1.0 size=N/A time=00:02:40.33 bitrate=N/A speed=0.944x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 21 times
-frame= 4833 fps= 28 q=-1.0 size=N/A time=00:02:41.06 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 17 times
-frame= 4851 fps= 28 q=-1.0 size=N/A time=00:02:41.66 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 4864 fps= 28 q=-1.0 size=N/A time=00:02:42.10 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 4881 fps= 28 q=-1.0 size=N/A time=00:02:42.66 bitrate=N/A speed=0.947x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 17 times
-frame= 4899 fps= 28 q=-1.0 size=N/A time=00:02:43.26 bitrate=N/A speed=0.947x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 18 times
-frame= 4918 fps= 28 q=-1.0 size=N/A time=00:02:43.90 bitrate=N/A speed=0.948x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 4929 fps= 28 q=-1.0 size=N/A time=00:02:44.26 bitrate=N/A speed=0.947x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 4945 fps= 28 q=-1.0 size=N/A time=00:02:44.80 bitrate=N/A speed=0.948x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 4960 fps= 28 q=-1.0 size=N/A time=00:02:45.30 bitrate=N/A speed=0.948x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 18 times
-frame= 4979 fps= 28 q=-1.0 size=N/A time=00:02:45.93 bitrate=N/A speed=0.949x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 20 times
-frame= 5000 fps= 29 q=-1.0 size=N/A time=00:02:46.63 bitrate=N/A speed=0.95x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 23 times
-frame= 5024 fps= 29 q=-1.0 size=N/A time=00:02:47.43 bitrate=N/A speed=0.952x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 18 times
-frame= 5043 fps= 29 q=-1.0 size=N/A time=00:02:48.06 bitrate=N/A speed=0.952x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 5056 fps= 29 q=-1.0 size=N/A time=00:02:48.50 bitrate=N/A speed=0.952x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5065 fps= 29 q=-1.0 size=N/A time=00:02:48.80 bitrate=N/A speed=0.951x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5074 fps= 28 q=-1.0 size=N/A time=00:02:49.10 bitrate=N/A speed=0.95x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5083 fps= 28 q=-1.0 size=N/A time=00:02:49.40 bitrate=N/A speed=0.949x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 5090 fps= 28 q=-1.0 size=N/A time=00:02:49.63 bitrate=N/A speed=0.947x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5099 fps= 28 q=-1.0 size=N/A time=00:02:49.93 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 5112 fps= 28 q=-1.0 size=N/A time=00:02:50.36 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 5128 fps= 28 q=-1.0 size=N/A time=00:02:50.90 bitrate=N/A speed=0.946x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 7 times
-frame= 5136 fps= 28 q=-1.0 size=N/A time=00:02:51.16 bitrate=N/A speed=0.945x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 5143 fps= 28 q=-1.0 size=N/A time=00:02:51.40 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 5154 fps= 28 q=-1.0 size=N/A time=00:02:51.76 bitrate=N/A speed=0.942x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 5164 fps= 28 q=-1.0 size=N/A time=00:02:52.10 bitrate=N/A speed=0.941x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 7 times
-frame= 5172 fps= 28 q=-1.0 size=N/A time=00:02:52.36 bitrate=N/A speed=0.94x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 7 times
-frame= 5180 fps= 28 q=-1.0 size=N/A time=00:02:52.63 bitrate=N/A speed=0.939x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 5193 fps= 28 q=-1.0 size=N/A time=00:02:53.06 bitrate=N/A speed=0.938x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 5205 fps= 28 q=-1.0 size=N/A time=00:02:53.46 bitrate=N/A speed=0.938x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5214 fps= 28 q=-1.0 size=N/A time=00:02:53.76 bitrate=N/A speed=0.937x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 5227 fps= 28 q=-1.0 size=N/A time=00:02:54.20 bitrate=N/A speed=0.937x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 5242 fps= 28 q=-1.0 size=N/A time=00:02:54.70 bitrate=N/A speed=0.937x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 5258 fps= 28 q=-1.0 size=N/A time=00:02:55.23 bitrate=N/A speed=0.937x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 5270 fps= 28 q=-1.0 size=N/A time=00:02:55.63 bitrate=N/A speed=0.936x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 5284 fps= 28 q=-1.0 size=N/A time=00:02:56.10 bitrate=N/A speed=0.936x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 5294 fps= 28 q=-1.0 size=N/A time=00:02:56.43 bitrate=N/A speed=0.935x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 5306 fps= 28 q=-1.0 size=N/A time=00:02:56.83 bitrate=N/A speed=0.935x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 5317 fps= 28 q=-1.0 size=N/A time=00:02:57.20 bitrate=N/A speed=0.934x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5326 fps= 28 q=-1.0 size=N/A time=00:02:57.50 bitrate=N/A speed=0.933x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 5336 fps= 28 q=-1.0 size=N/A time=00:02:57.83 bitrate=N/A speed=0.932x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 4 times
-frame= 5341 fps= 28 q=-1.0 size=N/A time=00:02:58.00 bitrate=N/A speed=0.93x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 5355 fps= 28 q=-1.0 size=N/A time=00:02:58.46 bitrate=N/A speed=0.93x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 5372 fps= 28 q=-1.0 size=N/A time=00:02:59.03 bitrate=N/A speed=0.93x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 5388 fps= 28 q=-1.0 size=N/A time=00:02:59.56 bitrate=N/A speed=0.931x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 5401 fps= 28 q=-1.0 size=N/A time=00:03:00.00 bitrate=N/A speed=0.93x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 5413 fps= 28 q=-1.0 size=N/A time=00:03:00.40 bitrate=N/A speed=0.93x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5422 fps= 28 q=-1.0 size=N/A time=00:03:00.70 bitrate=N/A speed=0.929x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 5434 fps= 28 q=-1.0 size=N/A time=00:03:01.10 bitrate=N/A speed=0.928x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 7 times
-frame= 5442 fps= 28 q=-1.0 size=N/A time=00:03:01.36 bitrate=N/A speed=0.927x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 5449 fps= 28 q=-1.0 size=N/A time=00:03:01.60 bitrate=N/A speed=0.926x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 8 times
-frame= 5458 fps= 28 q=-1.0 size=N/A time=00:03:01.90 bitrate=N/A speed=0.925x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 5465 fps= 28 q=-1.0 size=N/A time=00:03:02.13 bitrate=N/A speed=0.923x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 4 times
-frame= 5470 fps= 28 q=-1.0 size=N/A time=00:03:02.30 bitrate=N/A speed=0.921x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 25 times
-frame= 5496 fps= 28 q=-1.0 size=N/A time=00:03:03.16 bitrate=N/A speed=0.923x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 34 times
-frame= 5531 fps= 28 q=-1.0 size=N/A time=00:03:04.33 bitrate=N/A speed=0.927x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 32 times
-frame= 5564 fps= 28 q=-1.0 size=N/A time=00:03:05.43 bitrate=N/A speed=0.93x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 26 times
-frame= 5591 fps= 28 q=-1.0 size=N/A time=00:03:06.33 bitrate=N/A speed=0.932x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 31 times
-frame= 5623 fps= 28 q=-1.0 size=N/A time=00:03:07.40 bitrate=N/A speed=0.935x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 27 times
-frame= 5651 fps= 28 q=-1.0 size=N/A time=00:03:08.33 bitrate=N/A speed=0.937x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 25 times
-frame= 5677 fps= 28 q=-1.0 size=N/A time=00:03:09.20 bitrate=N/A speed=0.939x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 24 times
-frame= 5702 fps= 28 q=-1.0 size=N/A time=00:03:10.03 bitrate=N/A speed=0.941x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 29 times
-frame= 5732 fps= 28 q=-1.0 size=N/A time=00:03:11.03 bitrate=N/A speed=0.943x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 38 times
-frame= 5771 fps= 28 q=-1.0 size=N/A time=00:03:12.33 bitrate=N/A speed=0.947x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 38 times
-frame= 5810 fps= 29 q=-1.0 size=N/A time=00:03:13.63 bitrate=N/A speed=0.951x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 41 times
-frame= 5852 fps= 29 q=-1.0 size=N/A time=00:03:15.03 bitrate=N/A speed=0.956x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 46 times
-frame= 5899 fps= 29 q=-1.0 size=N/A time=00:03:16.60 bitrate=N/A speed=0.961x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 43 times
-frame= 5943 fps= 29 q=-1.0 size=N/A time=00:03:18.06 bitrate=N/A speed=0.966x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 49 times
-frame= 5993 fps= 29 q=-1.0 size=N/A time=00:03:19.73 bitrate=N/A speed=0.972x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 45 times
-frame= 6039 fps= 29 q=-1.0 size=N/A time=00:03:21.26 bitrate=N/A speed=0.977x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 48 times
-frame= 6088 fps= 29 q=-1.0 size=N/A time=00:03:22.90 bitrate=N/A speed=0.982x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 49 times
-frame= 6138 fps= 30 q=-1.0 size=N/A time=00:03:24.56 bitrate=N/A speed=0.988x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 48 times
-frame= 6187 fps= 30 q=-1.0 size=N/A time=00:03:26.20 bitrate=N/A speed=0.993x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 51 times
-frame= 6239 fps= 30 q=-1.0 size=N/A time=00:03:27.93 bitrate=N/A speed=0.999x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 34 times
-frame= 6274 fps= 30 q=-1.0 size=N/A time=00:03:29.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6289 fps= 30 q=-1.0 size=N/A time=00:03:29.60 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6304 fps= 30 q=-1.0 size=N/A time=00:03:30.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6319 fps= 30 q=-1.0 size=N/A time=00:03:30.60 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6334 fps= 30 q=-1.0 size=N/A time=00:03:31.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 6350 fps= 30 q=-1.0 size=N/A time=00:03:31.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6365 fps= 30 q=-1.0 size=N/A time=00:03:32.13 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6380 fps= 30 q=-1.0 size=N/A time=00:03:32.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6395 fps= 30 q=-1.0 size=N/A time=00:03:33.13 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6410 fps= 30 q=-1.0 size=N/A time=00:03:33.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6425 fps= 30 q=-1.0 size=N/A time=00:03:34.13 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6440 fps= 30 q=-1.0 size=N/A time=00:03:34.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6455 fps= 30 q=-1.0 size=N/A time=00:03:35.13 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6470 fps= 30 q=-1.0 size=N/A time=00:03:35.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 6486 fps= 30 q=-1.0 size=N/A time=00:03:36.16 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6501 fps= 30 q=-1.0 size=N/A time=00:03:36.66 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6516 fps= 30 q=-1.0 size=N/A time=00:03:37.16 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6531 fps= 30 q=-1.0 size=N/A time=00:03:37.66 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6546 fps= 30 q=-1.0 size=N/A time=00:03:38.16 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6561 fps= 30 q=-1.0 size=N/A time=00:03:38.66 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6576 fps= 30 q=-1.0 size=N/A time=00:03:39.16 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 6592 fps= 30 q=-1.0 size=N/A time=00:03:39.70 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6607 fps= 30 q=-1.0 size=N/A time=00:03:40.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6622 fps= 30 q=-1.0 size=N/A time=00:03:40.70 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6637 fps= 30 q=-1.0 size=N/A time=00:03:41.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 6653 fps= 30 q=-1.0 size=N/A time=00:03:41.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6668 fps= 30 q=-1.0 size=N/A time=00:03:42.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6683 fps= 30 q=-1.0 size=N/A time=00:03:42.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6698 fps= 30 q=-1.0 size=N/A time=00:03:43.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6713 fps= 30 q=-1.0 size=N/A time=00:03:43.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6728 fps= 30 q=-1.0 size=N/A time=00:03:44.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6743 fps= 30 q=-1.0 size=N/A time=00:03:44.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 6759 fps= 30 q=-1.0 size=N/A time=00:03:45.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6774 fps= 30 q=-1.0 size=N/A time=00:03:45.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6789 fps= 30 q=-1.0 size=N/A time=00:03:46.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6804 fps= 30 q=-1.0 size=N/A time=00:03:46.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6819 fps= 30 q=-1.0 size=N/A time=00:03:47.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6834 fps= 30 q=-1.0 size=N/A time=00:03:47.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 6850 fps= 30 q=-1.0 size=N/A time=00:03:48.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6865 fps= 30 q=-1.0 size=N/A time=00:03:48.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6880 fps= 30 q=-1.0 size=N/A time=00:03:49.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6895 fps= 30 q=-1.0 size=N/A time=00:03:49.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6910 fps= 30 q=-1.0 size=N/A time=00:03:50.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6925 fps= 30 q=-1.0 size=N/A time=00:03:50.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 6941 fps= 30 q=-1.0 size=N/A time=00:03:51.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6956 fps= 30 q=-1.0 size=N/A time=00:03:51.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6971 fps= 30 q=-1.0 size=N/A time=00:03:52.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 6986 fps= 30 q=-1.0 size=N/A time=00:03:52.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7001 fps= 30 q=-1.0 size=N/A time=00:03:53.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7017 fps= 30 q=-1.0 size=N/A time=00:03:53.86 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7032 fps= 30 q=-1.0 size=N/A time=00:03:54.36 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7047 fps= 30 q=-1.0 size=N/A time=00:03:54.86 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7062 fps= 30 q=-1.0 size=N/A time=00:03:55.36 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7077 fps= 30 q=-1.0 size=N/A time=00:03:55.86 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7092 fps= 30 q=-1.0 size=N/A time=00:03:56.36 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7108 fps= 30 q=-1.0 size=N/A time=00:03:56.90 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7121 fps= 30 q=-1.0 size=N/A time=00:03:57.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 7135 fps= 30 q=-1.0 size=N/A time=00:03:57.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7150 fps= 30 q=-1.0 size=N/A time=00:03:58.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7166 fps= 30 q=-1.0 size=N/A time=00:03:58.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7182 fps= 30 q=-1.0 size=N/A time=00:03:59.36 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7198 fps= 30 q=-1.0 size=N/A time=00:03:59.90 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 7212 fps= 30 q=-1.0 size=N/A time=00:04:00.36 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7225 fps= 30 q=-1.0 size=N/A time=00:04:00.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7238 fps= 30 q=-1.0 size=N/A time=00:04:01.23 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 7252 fps= 30 q=-1.0 size=N/A time=00:04:01.70 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7267 fps= 30 q=-1.0 size=N/A time=00:04:02.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7283 fps= 30 q=-1.0 size=N/A time=00:04:02.73 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7299 fps= 30 q=-1.0 size=N/A time=00:04:03.26 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7315 fps= 30 q=-1.0 size=N/A time=00:04:03.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7330 fps= 30 q=-1.0 size=N/A time=00:04:04.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7346 fps= 30 q=-1.0 size=N/A time=00:04:04.83 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 7363 fps= 30 q=-1.0 size=N/A time=00:04:05.40 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 7380 fps= 30 q=-1.0 size=N/A time=00:04:05.96 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7396 fps= 30 q=-1.0 size=N/A time=00:04:06.50 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7412 fps= 30 q=-1.0 size=N/A time=00:04:07.03 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7428 fps= 30 q=-1.0 size=N/A time=00:04:07.56 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7444 fps= 30 q=-1.0 size=N/A time=00:04:08.10 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7460 fps= 30 q=-1.0 size=N/A time=00:04:08.63 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 7477 fps= 30 q=-1.0 size=N/A time=00:04:09.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 7494 fps= 30 q=-1.0 size=N/A time=00:04:09.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7510 fps= 30 q=-1.0 size=N/A time=00:04:10.30 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7525 fps= 30 q=-1.0 size=N/A time=00:04:10.80 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7541 fps= 30 q=-1.0 size=N/A time=00:04:11.33 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 7558 fps= 30 q=-1.0 size=N/A time=00:04:11.90 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 7575 fps= 30 q=-1.0 size=N/A time=00:04:12.46 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7590 fps= 30 q=-1.0 size=N/A time=00:04:12.96 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7605 fps= 30 q=-1.0 size=N/A time=00:04:13.46 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7620 fps= 30 q=-1.0 size=N/A time=00:04:13.96 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7636 fps= 30 q=-1.0 size=N/A time=00:04:14.50 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 7651 fps= 30 q=-1.0 size=N/A time=00:04:15.00 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 7667 fps= 30 q=-1.0 size=N/A time=00:04:15.53 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7680 fps= 30 q=-1.0 size=N/A time=00:04:15.96 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7692 fps= 30 q=-1.0 size=N/A time=00:04:16.36 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7704 fps= 30 q=-1.0 size=N/A time=00:04:16.76 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7717 fps= 30 q=-1.0 size=N/A time=00:04:17.20 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7729 fps= 30 q=-1.0 size=N/A time=00:04:17.60 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7741 fps= 30 q=-1.0 size=N/A time=00:04:18.00 bitrate=N/A speed=   1x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7753 fps= 30 q=-1.0 size=N/A time=00:04:18.40 bitrate=N/A speed=0.999x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7765 fps= 30 q=-1.0 size=N/A time=00:04:18.80 bitrate=N/A speed=0.999x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7777 fps= 30 q=-1.0 size=N/A time=00:04:19.20 bitrate=N/A speed=0.998x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7789 fps= 30 q=-1.0 size=N/A time=00:04:19.60 bitrate=N/A speed=0.998x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7801 fps= 30 q=-1.0 size=N/A time=00:04:20.00 bitrate=N/A speed=0.997x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7813 fps= 30 q=-1.0 size=N/A time=00:04:20.40 bitrate=N/A speed=0.997x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7825 fps= 30 q=-1.0 size=N/A time=00:04:20.80 bitrate=N/A speed=0.996x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 7836 fps= 30 q=-1.0 size=N/A time=00:04:21.16 bitrate=N/A speed=0.996x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7849 fps= 30 q=-1.0 size=N/A time=00:04:21.60 bitrate=N/A speed=0.995x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7861 fps= 30 q=-1.0 size=N/A time=00:04:22.00 bitrate=N/A speed=0.995x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7874 fps= 30 q=-1.0 size=N/A time=00:04:22.43 bitrate=N/A speed=0.995x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7887 fps= 30 q=-1.0 size=N/A time=00:04:22.86 bitrate=N/A speed=0.994x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7900 fps= 30 q=-1.0 size=N/A time=00:04:23.30 bitrate=N/A speed=0.994x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7913 fps= 30 q=-1.0 size=N/A time=00:04:23.73 bitrate=N/A speed=0.993x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7925 fps= 30 q=-1.0 size=N/A time=00:04:24.13 bitrate=N/A speed=0.993x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 7937 fps= 30 q=-1.0 size=N/A time=00:04:24.53 bitrate=N/A speed=0.993x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7950 fps= 30 q=-1.0 size=N/A time=00:04:24.96 bitrate=N/A speed=0.992x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7963 fps= 30 q=-1.0 size=N/A time=00:04:25.40 bitrate=N/A speed=0.992x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 7974 fps= 30 q=-1.0 size=N/A time=00:04:25.76 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 7987 fps= 30 q=-1.0 size=N/A time=00:04:26.20 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 8000 fps= 30 q=-1.0 size=N/A time=00:04:26.63 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 8013 fps= 30 q=-1.0 size=N/A time=00:04:27.06 bitrate=N/A speed=0.99x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 8030 fps= 30 q=-1.0 size=N/A time=00:04:27.63 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 8046 fps= 30 q=-1.0 size=N/A time=00:04:28.16 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 8063 fps= 30 q=-1.0 size=N/A time=00:04:28.73 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 8080 fps= 30 q=-1.0 size=N/A time=00:04:29.30 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 8097 fps= 30 q=-1.0 size=N/A time=00:04:29.86 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 8113 fps= 30 q=-1.0 size=N/A time=00:04:30.40 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 15 times
-frame= 8129 fps= 30 q=-1.0 size=N/A time=00:04:30.93 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8143 fps= 30 q=-1.0 size=N/A time=00:04:31.40 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 8158 fps= 30 q=-1.0 size=N/A time=00:04:31.90 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8172 fps= 30 q=-1.0 size=N/A time=00:04:32.36 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 8185 fps= 30 q=-1.0 size=N/A time=00:04:32.80 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 14 times
-frame= 8200 fps= 30 q=-1.0 size=N/A time=00:04:33.30 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8214 fps= 30 q=-1.0 size=N/A time=00:04:33.76 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8226 fps= 30 q=-1.0 size=N/A time=00:04:34.16 bitrate=N/A speed=0.99x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8238 fps= 30 q=-1.0 size=N/A time=00:04:34.56 bitrate=N/A speed=0.99x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8250 fps= 30 q=-1.0 size=N/A time=00:04:34.96 bitrate=N/A speed=0.989x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8262 fps= 30 q=-1.0 size=N/A time=00:04:35.36 bitrate=N/A speed=0.989x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 8272 fps= 30 q=-1.0 size=N/A time=00:04:35.70 bitrate=N/A speed=0.988x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 8282 fps= 30 q=-1.0 size=N/A time=00:04:36.03 bitrate=N/A speed=0.988x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 8292 fps= 30 q=-1.0 size=N/A time=00:04:36.36 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 8303 fps= 30 q=-1.0 size=N/A time=00:04:36.73 bitrate=N/A speed=0.986x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8315 fps= 30 q=-1.0 size=N/A time=00:04:37.13 bitrate=N/A speed=0.986x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 8328 fps= 30 q=-1.0 size=N/A time=00:04:37.56 bitrate=N/A speed=0.986x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8340 fps= 30 q=-1.0 size=N/A time=00:04:37.96 bitrate=N/A speed=0.985x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8352 fps= 30 q=-1.0 size=N/A time=00:04:38.36 bitrate=N/A speed=0.985x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 8363 fps= 30 q=-1.0 size=N/A time=00:04:38.73 bitrate=N/A speed=0.984x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 8374 fps= 30 q=-1.0 size=N/A time=00:04:39.10 bitrate=N/A speed=0.984x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8386 fps= 30 q=-1.0 size=N/A time=00:04:39.50 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 8399 fps= 29 q=-1.0 size=N/A time=00:04:39.93 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 8412 fps= 29 q=-1.0 size=N/A time=00:04:40.36 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8426 fps= 29 q=-1.0 size=N/A time=00:04:40.83 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8438 fps= 29 q=-1.0 size=N/A time=00:04:41.23 bitrate=N/A speed=0.982x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8452 fps= 29 q=-1.0 size=N/A time=00:04:41.70 bitrate=N/A speed=0.982x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8466 fps= 29 q=-1.0 size=N/A time=00:04:42.16 bitrate=N/A speed=0.982x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 12 times
-frame= 8479 fps= 29 q=-1.0 size=N/A time=00:04:42.60 bitrate=N/A speed=0.982x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8493 fps= 29 q=-1.0 size=N/A time=00:04:43.06 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 17 times
-frame= 8511 fps= 29 q=-1.0 size=N/A time=00:04:43.66 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8525 fps= 29 q=-1.0 size=N/A time=00:04:44.13 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 23 times
-frame= 8549 fps= 29 q=-1.0 size=N/A time=00:04:44.93 bitrate=N/A speed=0.982x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 20 times
-frame= 8570 fps= 29 q=-1.0 size=N/A time=00:04:45.63 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 21 times
-frame= 8592 fps= 30 q=-1.0 size=N/A time=00:04:46.36 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 13 times
-frame= 8606 fps= 30 q=-1.0 size=N/A time=00:04:46.83 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 17 times
-frame= 8624 fps= 30 q=-1.0 size=N/A time=00:04:47.43 bitrate=N/A speed=0.984x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 16 times
-frame= 8641 fps= 30 q=-1.0 size=N/A time=00:04:48.00 bitrate=N/A speed=0.984x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 8652 fps= 30 q=-1.0 size=N/A time=00:04:48.36 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 8662 fps= 29 q=-1.0 size=N/A time=00:04:48.70 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 8672 fps= 29 q=-1.0 size=N/A time=00:04:49.03 bitrate=N/A speed=0.982x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 8683 fps= 29 q=-1.0 size=N/A time=00:04:49.40 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 11 times
-frame= 8695 fps= 29 q=-1.0 size=N/A time=00:04:49.80 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 10 times
-frame= 8706 fps= 29 q=-1.0 size=N/A time=00:04:50.16 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 9 times
-frame= 8716 fps= 29 q=-1.0 size=N/A time=00:04:50.50 bitrate=N/A speed=0.98x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 5 times
-frame= 8722 fps= 29 q=-1.0 size=N/A time=00:04:50.70 bitrate=N/A speed=0.979x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 5 times
-frame= 8728 fps= 29 q=-1.0 size=N/A time=00:04:50.90 bitrate=N/A speed=0.978x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 6 times
-frame= 8735 fps= 29 q=-1.0 size=N/A time=00:04:51.13 bitrate=N/A speed=0.977x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 23 times
-frame= 8759 fps= 29 q=-1.0 size=N/A time=00:04:51.93 bitrate=N/A speed=0.978x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 27 times
-frame= 8787 fps= 29 q=-1.0 size=N/A time=00:04:52.86 bitrate=N/A speed=0.979x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 31 times
-frame= 8819 fps= 29 q=-1.0 size=N/A time=00:04:53.93 bitrate=N/A speed=0.981x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 34 times
-frame= 8854 fps= 30 q=-1.0 size=N/A time=00:04:55.10 bitrate=N/A speed=0.983x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 30 times
-frame= 8885 fps= 30 q=-1.0 size=N/A time=00:04:56.13 bitrate=N/A speed=0.985x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 28 times
-frame= 8914 fps= 30 q=-1.0 size=N/A time=00:04:57.10 bitrate=N/A speed=0.987x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 32 times
-frame= 8947 fps= 30 q=-1.0 size=N/A time=00:04:58.20 bitrate=N/A speed=0.989x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 36 times
-frame= 8984 fps= 30 q=-1.0 size=N/A time=00:04:59.43 bitrate=N/A speed=0.991x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 32 times
-frame= 9017 fps= 30 q=-1.0 size=N/A time=00:05:00.53 bitrate=N/A speed=0.993x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 36 times
-frame= 9054 fps= 30 q=-1.0 size=N/A time=00:05:01.76 bitrate=N/A speed=0.996x    [rtp @ 0x30000d4390] RFC 2435 suggests two quantization tables, 1 provided
-    Last message repeated 41 times
-frame= 9096 fps= 30 q=-1.0 size=N/A time=00:05:03.16 bitrate=N/A speed=0.999x    frame= 9096 fps= 30 q=-1.0 Lsize=N/A time=00:05:03.16 bitrate=N/A speed=0.998x    
-video:924867kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown

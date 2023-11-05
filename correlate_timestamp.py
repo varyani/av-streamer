@@ -76,6 +76,4 @@ ffmpeg_df['Time'] = start_time + ffmpeg_df['Time']
 
 
 # Merge the DataFrames based on the 'Frame Number' column
-combined_df = csv_df.merge(ffmpeg_df, on='Frame Number', how='left')
-
 pass
