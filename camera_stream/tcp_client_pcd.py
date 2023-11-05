@@ -5,7 +5,7 @@ import sys
 
 # Client settings
 server_host = '15.181.49.118'
-server_port = 12352
+server_port = 12356
 buffer_size = 1024
 
 # Check if the directory name is provided as a command-line argument
