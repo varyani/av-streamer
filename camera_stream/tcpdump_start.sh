@@ -1,13 +1,13 @@
 #!/bin/bash
 
 # Check for the correct number of command-line arguments
-if [ "$#" -ne 2 ]; then
-    echo "Usage: $0 <output_filename> <src_ip_address>"
+if [ "$#" -ne 1 ]; then
+    echo "Usage: $0 <output_filename>"
     exit 1
 fi
 
 output_filename="$1"
-src_ip_address=$(curl -s ifconfig.me) # get public ip address 
+src_ip_address=$(curl -s ifconfig.me) # get public ip address
 remote_output="/home/ubuntu/Projects/av-streamer/tcp_dump_server_results/${output_filename}.txt"
 
 # Start a detached screen session for the remote ssh command with the specified output filename and IP address
