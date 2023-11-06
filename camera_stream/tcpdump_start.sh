@@ -7,7 +7,7 @@ if [ "$#" -ne 2 ]; then
 fi
 
 output_filename="$1"
-src_ip_address="$2"
+src_ip_address=$(curl -s ifconfig.me) # get public ip address 
 remote_output="/home/ubuntu/Projects/av-streamer/tcp_dump_server_results/${output_filename}.txt"
 
 # Start a detached screen session for the remote ssh command with the specified output filename and IP address
