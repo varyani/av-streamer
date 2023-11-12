@@ -1,9 +1,9 @@
 # Read the original text file
-with open("vehicle_pcdstreamer_Day4_WinonaToMinneapolis_drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5_.csv", "r") as file:
+with open("exp9.csv", "r") as file:
     lines = file.readlines()
 
 # Create a new CSV file and write the updated content
-with open("vehicle_pcdstreamer_Day4_WinonaToMinneapolis_drive_mn_2022-08-18-12-25-35_0_front_ouster_pcd_voxel_0.5_.csv", "w") as csv_file:
+with open("exp9.csv", "w") as csv_file:
     # Write the header (first row) as is
     csv_file.write(lines[0])
 
