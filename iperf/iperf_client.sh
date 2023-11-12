@@ -9,4 +9,4 @@ test_number="$1"
 
 output_file="iperf_results_$(printf "%02d" "$test_number").txt"
 
-iperf3 -c 15.181.49.118 -b 500M -t 300 -i 1 | tee "$output_file"
+iperf3 -c 15.181.49.74 -b 500M -t 300 -i 1 | tee "$output_file"
