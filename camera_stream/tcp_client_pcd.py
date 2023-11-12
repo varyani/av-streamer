@@ -22,7 +22,7 @@ client_socket.connect((server_host, server_port))
 file_counter = 1
 file_path = f"/media/nitin/nitin/extracted/{directory_name}/point_cloud_{file_counter:02d}.pcd"
 
-print(f"Point Cloud File Number, File Transmission Beginning Time")
+print(f"Point Cloud File Number,File Transmission Beginning Time")
 # Send files to the server
 while os.path.exists(file_path):
     start_time = time.time()  # Record the start time
