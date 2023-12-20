@@ -34,7 +34,7 @@ try:
         counter = 1
         csv_data = []
         data, client_address = server_socket.recvfrom(buffer_size)
-        server_socket.settimeout(5.0)
+        server_socket.settimeout(15.0)
         while True:
             try:
                 if b'\x01' in data:
@@ -57,7 +57,7 @@ try:
                 data, _ = server_socket.recvfrom(buffer_size)
 
             except socket.timeout:
-                print("No data received within the last 5 seconds.")
+                print("No data received within the last 15 seconds.")
                 break
 
         # Write the data to a CSV file
