@@ -30,6 +30,7 @@ if [[ "$1" =~ ^[1-6]$ ]]; then
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Started command: ${commands[$1-1]}"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Started command: ${commands[$1-1]}" >> ../results_client/timestamps.txt
     ${commands[$1-1]} 2>&1 | tee ../results_client/vehicle_ffmpeg_"$sensor_type"_"$video_type"_"$2".txt
+    echo "${commands[$1-1]} 2>&1 | tee ../results_client/vehicle_ffmpeg_"$sensor_type"_"$video_type"_"$2".txt"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Completed command: ${commands[$1-1]}"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Completed command: ${commands[$1-1]}" >> ../results_client/timestamps.txt
     echo "--------------------------------------------------------" >> ../results_client/timestamps.txt
@@ -43,6 +44,7 @@ if [[ "$1" =~ ^[7-9]|10|11|12$ ]]; then
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Started command: ${commands[$1-1]}"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Started command: ${commands[$1-1]}" >> ../results_client/timestamps.txt
     ${commands[$1-1]} 2>&1 | tee ../results_client/vehicle_pcdstreamer_"$sensor_type"_"$2".csv
+    echo "${commands[$1-1]} 2>&1 | tee ../results_client/vehicle_pcdstreamer_"$sensor_type"_"$2".csv"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Completed command: ${commands[$1-1]}"
     echo "$(date +"%Y-%m-%d %H:%M:%S") - Completed command: ${commands[$1-1]}" >> ../results_client/timestamps.txt
     echo "--------------------------------------------------------" >> ../results_client/timestamps.txt
