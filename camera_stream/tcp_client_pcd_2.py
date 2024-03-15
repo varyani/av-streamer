@@ -4,7 +4,7 @@ import time
 import sys
 
 # Client settings
-server_host = '15.181.49.74'
+server_host = '15.181.49.20'
 server_port = 12357
 buffer_size = 1024
 
