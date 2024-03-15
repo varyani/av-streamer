@@ -2,7 +2,7 @@ import pandas as pd
 import os
 
 # Read CSV file
-csv_file = "camera_stream/exp3_size.csv"
+csv_file = "exp3_size.csv"
 df = pd.read_csv(csv_file)
 
 # Define directory name
