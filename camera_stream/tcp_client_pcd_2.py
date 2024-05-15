@@ -34,7 +34,7 @@ while os.path.exists(file_path):
         client_socket.send(b'\x01')
     end_time = time.time()  # Record the end time
     time_diff = (end_time - start_time)
-    time.sleep(max(0.0, 2 - time_diff))  # Introduce a 0.1 ms delay here
+    time.sleep(max(0.0, 0.1 - time_diff))  # Introduce a 0.1 ms delay here
     print(f"{file_counter},{start_time}")
 
     file_counter += 1

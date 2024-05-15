@@ -32,6 +32,7 @@ try:
 
     while True:
         # Accept a client connection
+
         client_socket, client_address = server_socket.accept()
         print(f"Accepted connection from {client_address}")
 
